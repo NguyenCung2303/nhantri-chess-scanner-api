@@ -1,0 +1,977 @@
+{
+  "id": "200-brilliant-endgames",
+  "title": "200 Brilliant Endgames — Trang 10–19 (Bản dịch tiếng Việt)",
+  "description": "Irving Chernev. Lời tòa soạn và Thế cờ tàn 1–9.",
+  "status": "draft",
+  "settings": {
+    "sourceContent": "book.content.json",
+    "pageAspect": 0.707
+  },
+  "pages": [
+    {
+      "id": "page-010",
+      "title": "Trang [10] — Lời tòa soạn",
+      "printedPage": 10,
+      "background": {
+        "type": "color",
+        "value": "#fffdf7"
+      },
+      "elements": [
+        {
+          "id": "p010-title",
+          "type": "text",
+          "content": "LỜI TÒA SOẠN",
+          "x": 8,
+          "y": 7,
+          "width": 84,
+          "height": 6,
+          "style": {
+            "fontSize": 24,
+            "fontWeight": "700",
+            "textAlign": "center",
+            "color": "#1f2a44"
+          }
+        },
+        {
+          "id": "p010-body",
+          "type": "text",
+          "content": "Irving Chernev đã hoàn tất việc sưu tầm tư liệu cho cuốn sách này không lâu trước khi ông qua đời vào năm 1981. Ông đã viết xong các lời bình và sắp xếp các ván cờ theo một trật tự tương đối. Đáng tiếc là ông lại để bản thảo dưới dạng hệ ký hiệu mô tả (descriptive notation). Tệ hơn nữa, toàn bộ đều là bản chép tay. Chính Irving hẳn sẽ là người đầu tiên thừa nhận rằng chữ viết tay của ông không được đẹp — quả thực, nó đã làm đau đầu các chuyên gia giải mã suốt nhiều năm trời. Toàn bộ nét dí dỏm sắc sảo quen thuộc của ông vẫn vẹn nguyên ở đây — đoạn mà chúng tôi tâm đắc nhất là lời bình sau nước đi thứ 5 của Trắng trong Thế cờ tàn 64 (Ending 64) — và chúng tôi đã nỗ lực hết sức để chuyển thể trung thực sang hệ ký hiệu đại số (algebraic notation) sao cho rõ ràng, dễ đọc. Có lẽ chúng tôi vẫn khó tránh khỏi đôi chỗ sai sót — mong bạn đọc lượng thứ — nhưng chúng tôi hy vọng các bạn sẽ yêu thích những thế cờ tàn này nhiều như chính chúng tôi vậy.",
+          "x": 8,
+          "y": 16,
+          "width": 84,
+          "height": 62,
+          "style": {
+            "fontSize": 14,
+            "lineHeight": 1.5,
+            "textAlign": "justify",
+            "color": "#222222"
+          }
+        },
+        {
+          "id": "p010-sign",
+          "type": "text",
+          "content": "ADAM HART-DAVIS\nJASON HART-DAVIS\nTháng 9 năm 1989",
+          "x": 50,
+          "y": 80,
+          "width": 42,
+          "height": 12,
+          "style": {
+            "fontSize": 13,
+            "fontWeight": "600",
+            "textAlign": "right",
+            "color": "#1f2a44"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-011",
+      "title": "Trang 11 — Thế cờ tàn 1",
+      "printedPage": 11,
+      "problemId": "ending-001",
+      "background": {
+        "type": "color",
+        "value": "#fffdf7"
+      },
+      "elements": [
+        {
+          "id": "p011-title",
+          "type": "text",
+          "content": "THẾ CỜ TÀN 1  (ENDING 1)",
+          "x": 6,
+          "y": 3,
+          "width": 88,
+          "height": 5,
+          "style": {
+            "fontSize": 20,
+            "fontWeight": "700",
+            "color": "#1f2a44"
+          }
+        },
+        {
+          "id": "p011-meta",
+          "type": "text",
+          "content": "Afansiev, Duizov, 1967",
+          "x": 6,
+          "y": 8,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#333333"
+          }
+        },
+        {
+          "id": "p011-task",
+          "type": "text",
+          "content": "Trắng đi trước và thắng  (White to play and win)",
+          "x": 6,
+          "y": 11.5,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#1f4e8c"
+          }
+        },
+        {
+          "id": "p011-board",
+          "type": "chessboard",
+          "x": 25.0,
+          "y": 15.5,
+          "width": 50,
+          "height": 35.35,
+          "title": "Thế cờ tàn 1",
+          "fen": "5K1B/8/7p/5k1r/8/5PP1/p3P3/8 w - - 0 1",
+          "originalFen": "5K1B/8/7p/5k1r/8/5PP1/p3P3/8 w - - 0 1",
+          "orientation": "white",
+          "interactionMode": "legal",
+          "interactive": true,
+          "arrows": [],
+          "highlights": [],
+          "notes": "Trắng đi trước và thắng\nLời giải: 1. Kf7 Rh1 2. e4+ Kg5 3. Bf6+ Kh5 4. g4#\nKết quả: Trắng thắng",
+          "problemId": "ending-001",
+          "pgn": "[Event \"200 Brilliant Endgames — Ending 1\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"5K1B/8/7p/5k1r/8/5PP1/p3P3/8 w - - 0 1\"]\n[Annotator \"Afansiev, Duizov, 1967\"]\n\n1. Kf7 (1. g4+? Kg6! 2. gxh5+ Kh7 3. Bc3 a1=Q 4. Bxa1 {Hòa pat.}) 1... Rh1 (1... Rg5 2. e4#) 2. e4+ Kg5 3. Bf6+ Kh5 4. g4# 1-0"
+        },
+        {
+          "id": "p011-body",
+          "type": "text",
+          "content": "Nước đi đầu tiên hiển nhiên là 1 g4+, bắt được Xe, hẳn sẽ được chín mươi chín trên một trăm kỳ thủ lựa chọn. Thế nhưng nước đi đầy uy lực này lại thất bại! Sau 1 g4+ Kg6! 2 gxh5+ Kh7 3 Bc3 (hoặc đi tới bất kỳ ô nào khác) a1=Q 4 Bxa1, Đen thủ hòa thành công nhờ thế hòa pat!\nCách đi chính xác:\n1. Kf7\nGiờ đây mối đe dọa 2 g4+ trở nên hết sức nguy hiểm.\n1. …   Rh1\nChắc chắn không thể đi 1 . . . Rg5 2 e4 mate.\n2. e4+   Kg5\n3. Bf6+   Kh5\n4. g4 mate\nMột thế cờ tàn tuyệt hay.",
+          "x": 6,
+          "y": 51.85,
+          "width": 88,
+          "height": 42.15,
+          "style": {
+            "fontSize": 13,
+            "lineHeight": 1.38,
+            "color": "#222222"
+          }
+        },
+        {
+          "id": "p011-folio",
+          "type": "text",
+          "content": "",
+          "x": 44,
+          "y": 95,
+          "width": 12,
+          "height": 3,
+          "style": {
+            "fontSize": 11,
+            "textAlign": "center",
+            "color": "#777777"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-012",
+      "title": "Trang 12 — Thế cờ tàn 2",
+      "printedPage": 12,
+      "problemId": "ending-002",
+      "background": {
+        "type": "color",
+        "value": "#fffdf7"
+      },
+      "elements": [
+        {
+          "id": "p012-title",
+          "type": "text",
+          "content": "THẾ CỜ TÀN 2  (ENDING 2)",
+          "x": 6,
+          "y": 3,
+          "width": 88,
+          "height": 5,
+          "style": {
+            "fontSize": 20,
+            "fontWeight": "700",
+            "color": "#1f2a44"
+          }
+        },
+        {
+          "id": "p012-meta",
+          "type": "text",
+          "content": "Afansiev, Duizov, 1969",
+          "x": 6,
+          "y": 8,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#333333"
+          }
+        },
+        {
+          "id": "p012-task",
+          "type": "text",
+          "content": "Trắng đi trước và hòa  (White to play and draw)",
+          "x": 6,
+          "y": 11.5,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#1f4e8c"
+          }
+        },
+        {
+          "id": "p012-board",
+          "type": "chessboard",
+          "x": 25.0,
+          "y": 15.5,
+          "width": 50,
+          "height": 35.35,
+          "title": "Thế cờ tàn 2",
+          "fen": "2n1kq2/8/K3P3/4N1PN/8/7B/8/8 w - - 0 1",
+          "originalFen": "2n1kq2/8/K3P3/4N1PN/8/7B/8/8 w - - 0 1",
+          "orientation": "white",
+          "interactionMode": "legal",
+          "interactive": true,
+          "arrows": [],
+          "highlights": [],
+          "notes": "Trắng đi trước và hòa\nLời giải: 1. Nf6+ Kd8 2. e7+ Nxe7 3. Kb7 Qg7 4. Kb8 Qf8 5. Kb7\nKết quả: Hòa",
+          "problemId": "ending-002",
+          "pgn": "[Event \"200 Brilliant Endgames — Ending 2\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1/2-1/2\"]\n[SetUp \"1\"]\n[FEN \"2n1kq2/8/K3P3/4N1PN/8/7B/8/8 w - - 0 1\"]\n[Annotator \"Afansiev, Duizov, 1969\"]\n\n1. Nf6+ Kd8 (1... Ke7 2. Ng6+) 2. e7+! Nxe7 3. Kb7! Qg7 4. Kb8! Qf8 5. Kb7 1/2-1/2"
+        },
+        {
+          "id": "p012-body",
+          "type": "text",
+          "content": "Những nước đi êm ái đôi khi cũng uy lực không kém gì những đòn giáng sấm sét, như ta thấy ở đây.\n1. Nf6+   Kd8\nKhông thể đi 1 . . . Ke7, khi đó 2 Ng6+ bắt chết Hậu.\n2. e7+!   Nxe7\nBắt buộc, vì nếu ăn lại bằng Vua hoặc Hậu sẽ thua bởi đòn chĩa đôi của Mã.\n3. Kb7!\nÊm ái, nhưng đầy hiệu quả.\n3. …   Qg7\nNước đỡ duy nhất có thể; Vua không thể di chuyển, Mã không dám nhúc nhích vì sẽ bị 4 Nc6 mate, trong khi Hậu cũng không còn nước đi an toàn nào khác.\n4. Kb8!\nTrắng bằng lòng chờ đợi hoặc lặp lại nước đi.\n4. …   Qf8\nQuân Hậu (than ôi!) không còn ô an toàn nào khác để mở đường.\n5. Kb7\nHòa cờ. (Drawn.)\nVua Trắng lặng lẽ ép hòa bằng thế lặp lại vị trí.",
+          "x": 6,
+          "y": 51.85,
+          "width": 88,
+          "height": 42.15,
+          "style": {
+            "fontSize": 12,
+            "lineHeight": 1.38,
+            "color": "#222222"
+          }
+        },
+        {
+          "id": "p012-folio",
+          "type": "text",
+          "content": "",
+          "x": 44,
+          "y": 95,
+          "width": 12,
+          "height": 3,
+          "style": {
+            "fontSize": 11,
+            "textAlign": "center",
+            "color": "#777777"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-013",
+      "title": "Trang 13 — Thế cờ tàn 3",
+      "printedPage": 13,
+      "problemId": "ending-003",
+      "background": {
+        "type": "color",
+        "value": "#fffdf7"
+      },
+      "elements": [
+        {
+          "id": "p013-title",
+          "type": "text",
+          "content": "THẾ CỜ TÀN 3  (ENDING 3)",
+          "x": 6,
+          "y": 3,
+          "width": 88,
+          "height": 5,
+          "style": {
+            "fontSize": 20,
+            "fontWeight": "700",
+            "color": "#1f2a44"
+          }
+        },
+        {
+          "id": "p013-meta",
+          "type": "text",
+          "content": "Afansiev, Duizov, 1970",
+          "x": 6,
+          "y": 8,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#333333"
+          }
+        },
+        {
+          "id": "p013-task",
+          "type": "text",
+          "content": "Trắng đi trước và hòa  (White to play and draw)",
+          "x": 6,
+          "y": 11.5,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#1f4e8c"
+          }
+        },
+        {
+          "id": "p013-board",
+          "type": "chessboard",
+          "x": 25.0,
+          "y": 15.5,
+          "width": 50,
+          "height": 35.35,
+          "title": "Thế cờ tàn 3",
+          "fen": "5k1K/3p2R1/6pb/4P3/8/5p2/8/8 w - - 0 1",
+          "originalFen": "5k1K/3p2R1/6pb/4P3/8/5p2/8/8 w - - 0 1",
+          "orientation": "white",
+          "interactionMode": "legal",
+          "interactive": true,
+          "arrows": [],
+          "highlights": [],
+          "notes": "Trắng đi trước và hòa\nLời giải: 1. Rxg6 Bg7+ 2. Rxg7 f2 3. e6 f1=Q 4. Rf7+ Qxf7 5. e7+\nKết quả: Hòa",
+          "problemId": "ending-003",
+          "pgn": "[Event \"200 Brilliant Endgames — Ending 3\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1/2-1/2\"]\n[SetUp \"1\"]\n[FEN \"5k1K/3p2R1/6pb/4P3/8/5p2/8/8 w - - 0 1\"]\n[Annotator \"Afansiev, Duizov, 1970\"]\n\n1. Rxg6 Bg7+ 2. Rxg7 f2 3. e6 f1=Q (3... dxe6 4. Rg8+ Kf7 5. Rg7+ Kf6 6. Kg8) 4. Rf7+ Qxf7 5. e7+ 1/2-1/2"
+        },
+        {
+          "id": "p013-body",
+          "type": "text",
+          "content": "Bất chấp tình thế hiểm nghèo — một quân Xe đang bị tấn công, còn một quân Tốt đối phương thì đang lao xuống chuẩn bị phong Hậu — Trắng vẫn thủ hòa bằng một đòn phối hợp nhỏ đầy mê hoặc.\n1. Rxg6\nTấn công Tượng, đồng thời đe dọa 2 Rf6+, bắt được quân Tốt nguy hiểm.\n1. …   Bg7+\nMột tài nguyên phòng thủ khéo léo và đầy bất ngờ.\n2. Rxg7   f2\n3. e6   f1=Q\nHoặc 3 . . . dxe6 4 Rg8+ Kf7 5 Rg7+ Kf6 6 Kg8, và mối đe dọa 7 Rf7+ mang tính quyết định.\n4. Rf7+   Qxf7\n5. e7+   any — Hòa pat. (Stalemate.)",
+          "x": 6,
+          "y": 51.85,
+          "width": 88,
+          "height": 42.15,
+          "style": {
+            "fontSize": 13,
+            "lineHeight": 1.38,
+            "color": "#222222"
+          }
+        },
+        {
+          "id": "p013-folio",
+          "type": "text",
+          "content": "13",
+          "x": 44,
+          "y": 95,
+          "width": 12,
+          "height": 3,
+          "style": {
+            "fontSize": 11,
+            "textAlign": "center",
+            "color": "#777777"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-014",
+      "title": "Trang 14 — Thế cờ tàn 4",
+      "printedPage": 14,
+      "problemId": "ending-004",
+      "background": {
+        "type": "color",
+        "value": "#fffdf7"
+      },
+      "elements": [
+        {
+          "id": "p014-title",
+          "type": "text",
+          "content": "THẾ CỜ TÀN 4  (ENDING 4)",
+          "x": 6,
+          "y": 3,
+          "width": 88,
+          "height": 5,
+          "style": {
+            "fontSize": 20,
+            "fontWeight": "700",
+            "color": "#1f2a44"
+          }
+        },
+        {
+          "id": "p014-meta",
+          "type": "text",
+          "content": "Apschenek, 1933",
+          "x": 6,
+          "y": 8,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#333333"
+          }
+        },
+        {
+          "id": "p014-task",
+          "type": "text",
+          "content": "Trắng đi trước và thắng  (White to play and win)",
+          "x": 6,
+          "y": 11.5,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#1f4e8c"
+          }
+        },
+        {
+          "id": "p014-board",
+          "type": "chessboard",
+          "x": 25.0,
+          "y": 15.5,
+          "width": 50,
+          "height": 35.35,
+          "title": "Thế cờ tàn 4",
+          "fen": "7K/6p1/4P2k/2B4p/8/p3R3/bp6/8 w - - 0 1",
+          "originalFen": "7K/6p1/4P2k/2B4p/8/p3R3/bp6/8 w - - 0 1",
+          "orientation": "white",
+          "interactionMode": "legal",
+          "interactive": true,
+          "arrows": [],
+          "highlights": [],
+          "notes": "Trắng đi trước và thắng\nLời giải: 1. Re1 b1=Q 2. Rxb1 Bxb1 3. e7 a2 4. Be3+ g5 5. Bd4 Bg6 6. Bg7#\nKết quả: Trắng thắng",
+          "problemId": "ending-004",
+          "pgn": "[Event \"200 Brilliant Endgames — Ending 4\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"7K/6p1/4P2k/2B4p/8/p3R3/bp6/8 w - - 0 1\"]\n[Annotator \"Apschenek, 1933\"]\n\n1. Re1 b1=Q 2. Rxb1 Bxb1 3. e7 a2 (3... Bg6 4. Be3#) 4. Be3+ g5 (4... Kg6) 5. Bd4 Bg6 6. Bg7# 1-0"
+        },
+        {
+          "id": "p014-body",
+          "type": "text",
+          "content": "Vua Đen khốn khổ vì bị vây chặt bởi chính đạo quân của mình.\n1. Re1   b1=Q\n2. Rxb1   Bxb1\n3. e7   a2\nNếu thay vào đó Đen đi 3 . . . Bg6 để chặn Tốt, nước đáp trả 4 Be3 mate sẽ khiến Đen phải bẽ bàng.\n4. Be3+   g5\nBắt buộc, vì 4 . . . Kg6 sẽ cho phép Trắng phong Hậu kèm chiếu.\n5. Bd4\nKìm chân Tốt cột a của Đen, đồng thời đe dọa phong Hậu cho quân Tốt thông của chính mình.\n5. …   Bg6\n6. Bg7 mate!\nĐức Vua xấu số không còn lối thoát!",
+          "x": 6,
+          "y": 51.85,
+          "width": 88,
+          "height": 42.15,
+          "style": {
+            "fontSize": 13,
+            "lineHeight": 1.38,
+            "color": "#222222"
+          }
+        },
+        {
+          "id": "p014-folio",
+          "type": "text",
+          "content": "",
+          "x": 44,
+          "y": 95,
+          "width": 12,
+          "height": 3,
+          "style": {
+            "fontSize": 11,
+            "textAlign": "center",
+            "color": "#777777"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-015",
+      "title": "Trang 15 — Thế cờ tàn 5",
+      "printedPage": 15,
+      "problemId": "ending-005",
+      "background": {
+        "type": "color",
+        "value": "#fffdf7"
+      },
+      "elements": [
+        {
+          "id": "p015-title",
+          "type": "text",
+          "content": "THẾ CỜ TÀN 5  (ENDING 5)",
+          "x": 6,
+          "y": 3,
+          "width": 88,
+          "height": 5,
+          "style": {
+            "fontSize": 20,
+            "fontWeight": "700",
+            "color": "#1f2a44"
+          }
+        },
+        {
+          "id": "p015-meta",
+          "type": "text",
+          "content": "Babic, 1901",
+          "x": 6,
+          "y": 8,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#333333"
+          }
+        },
+        {
+          "id": "p015-task",
+          "type": "text",
+          "content": "Trắng đi trước và hòa  (White to play and draw)",
+          "x": 6,
+          "y": 11.5,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#1f4e8c"
+          }
+        },
+        {
+          "id": "p015-board",
+          "type": "chessboard",
+          "x": 25.0,
+          "y": 15.5,
+          "width": 50,
+          "height": 35.35,
+          "title": "Thế cờ tàn 5",
+          "fen": "B6b/8/2K3k1/3p4/8/1p6/7B/8 w - - 0 1",
+          "originalFen": "B6b/8/2K3k1/3p4/8/1p6/7B/8 w - - 0 1",
+          "orientation": "white",
+          "interactionMode": "legal",
+          "interactive": true,
+          "arrows": [],
+          "highlights": [],
+          "notes": "Trắng đi trước và hòa\nLời giải: 1. Be5 Bxe5 2. Kxd5 Kf5 3. Bc6 b2 4. Ba4 b1=Q 5. Bc2+ Qxc2\nKết quả: Hòa",
+          "problemId": "ending-005",
+          "pgn": "[Event \"200 Brilliant Endgames — Ending 5\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1/2-1/2\"]\n[SetUp \"1\"]\n[FEN \"B6b/8/2K3k1/3p4/8/1p6/7B/8 w - - 0 1\"]\n[Annotator \"Babic, 1901\"]\n\n1. Be5! Bxe5 (1... d4 2. Bxd4 Bxd4 3. Kd5 b2 4. Kxd4 b1=Q 5. Be4+) 2. Kxd5 Kf5 (2... Bf6 3. Ke6) 3. Bc6 b2 4. Ba4 b1=Q 5. Bc2+ Qxc2 1/2-1/2"
+        },
+        {
+          "id": "p015-body",
+          "type": "text",
+          "content": "Sự chuẩn xác tuyệt đối về nhịp độ thời gian làm nên nét đặc trưng của thế cờ nghiên cứu này.\n1. Be5!\nMột nước thí quân bắt buộc phải chấp nhận.\n1. …   Bxe5\nNếu thay vào đó Đen đi 1 . . . d4, tiếp theo sẽ là 2 Bxd4 Bxd4 3 Kd5 b2 4 Kxd4 b1=Q 5 Be4+ và quân Hậu bị bắt mất.\n2. Kxd5   Kf5\nCũng không khá hơn là 2 . . . Bf6 3 Ke6 và Trắng dùng Tượng kiểm soát ô e4.\n3. Bc6   b2\n4. Ba4   b1=Q\n5. Bc2+   Qxc2\nHòa pat. (Stalemate.)",
+          "x": 6,
+          "y": 51.85,
+          "width": 88,
+          "height": 42.15,
+          "style": {
+            "fontSize": 13,
+            "lineHeight": 1.38,
+            "color": "#222222"
+          }
+        },
+        {
+          "id": "p015-folio",
+          "type": "text",
+          "content": "15",
+          "x": 44,
+          "y": 95,
+          "width": 12,
+          "height": 3,
+          "style": {
+            "fontSize": 11,
+            "textAlign": "center",
+            "color": "#777777"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-016",
+      "title": "Trang 16 — Thế cờ tàn 6",
+      "printedPage": 16,
+      "problemId": "ending-006",
+      "background": {
+        "type": "color",
+        "value": "#fffdf7"
+      },
+      "elements": [
+        {
+          "id": "p016-title",
+          "type": "text",
+          "content": "THẾ CỜ TÀN 6  (ENDING 6)",
+          "x": 6,
+          "y": 3,
+          "width": 88,
+          "height": 5,
+          "style": {
+            "fontSize": 20,
+            "fontWeight": "700",
+            "color": "#1f2a44"
+          }
+        },
+        {
+          "id": "p016-meta",
+          "type": "text",
+          "content": "Badaj, 1967",
+          "x": 6,
+          "y": 8,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#333333"
+          }
+        },
+        {
+          "id": "p016-task",
+          "type": "text",
+          "content": "Trắng đi trước và hòa  (White to play and draw)",
+          "x": 6,
+          "y": 11.5,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#1f4e8c"
+          }
+        },
+        {
+          "id": "p016-board",
+          "type": "chessboard",
+          "x": 25.0,
+          "y": 15.5,
+          "width": 50,
+          "height": 35.35,
+          "title": "Thế cờ tàn 6",
+          "fen": "8/7k/8/6r1/B4b2/3K1n2/7P/5N2 w - - 0 1",
+          "originalFen": "8/7k/8/6r1/B4b2/3K1n2/7P/5N2 w - - 0 1",
+          "orientation": "white",
+          "interactionMode": "legal",
+          "interactive": true,
+          "arrows": [],
+          "highlights": [],
+          "notes": "Trắng đi trước và hòa\nLời giải: 1. Ke4 Nh4 2. Kxf4 Rf5+ 3. Kg4 Rxf1 4. Bc2+ Ng6 5. Kh5 Rf6 6. h4 Kg7 7. Bxg6 Rxg6\nKết quả: Hòa",
+          "problemId": "ending-006",
+          "pgn": "[Event \"200 Brilliant Endgames — Ending 6\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1/2-1/2\"]\n[SetUp \"1\"]\n[FEN \"8/7k/8/6r1/B4b2/3K1n2/7P/5N2 w - - 0 1\"]\n[Annotator \"Badaj, 1967\"]\n\n1. Ke4 Nh4 (1... Nxh2 2. Kxf4 Rg4+ 3. Kf5 Rxa4 4. Nxh2) (1... Rg1 2. Kxf4 Rxf1 3. Bb5 Rf2 4. Kg3 Rb2 5. Bd3+) 2. Kxf4 Rf5+ 3. Kg4 Rxf1 4. Bc2+ (4. Kxh4? Rf4+) 4... Ng6 5. Kh5 Rf6 6. h4 Kg7 7. Bxg6! Rxg6 1/2-1/2"
+        },
+        {
+          "id": "p016-body",
+          "type": "text",
+          "content": "Sự điều động khéo léo của Vua Trắng giúp ông thoát khỏi một thất bại tưởng chừng như cầm chắc.\n1. Ke4   Nh4\nNếu thay vào đó Đen thử 1 . . . Nxh2, tiếp theo sẽ là 2 Kxf4 Rg4+ 3 Kf5 Rxa4 4 Nxh2 và thế cờ hòa.\nHoặc nếu 1 . . . Rg1 2 Kxf4 Rxf1 3 Bb5 Rf2 4 Kg3 Rb2 5 Bd3+ tiếp theo là 6 Kxf3 và hòa cờ.\n2. Kxf4   Rf5+\n3. Kg4   Rxf1\n4. Bc2+\nKhông thể ăn ngay 4 Kxh4, vì nước đáp trả 4 . . . Rf4+ sẽ bắt chết Tượng.\n4. …   Ng6\n5. Kh5   Rf6\n6. h4   Kg7\n7. Bxg6!   Rxg6\nHòa pat. (Stalemate.)",
+          "x": 6,
+          "y": 51.85,
+          "width": 88,
+          "height": 42.15,
+          "style": {
+            "fontSize": 13,
+            "lineHeight": 1.38,
+            "color": "#222222"
+          }
+        },
+        {
+          "id": "p016-folio",
+          "type": "text",
+          "content": "",
+          "x": 44,
+          "y": 95,
+          "width": 12,
+          "height": 3,
+          "style": {
+            "fontSize": 11,
+            "textAlign": "center",
+            "color": "#777777"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-017",
+      "title": "Trang 17 — Thế cờ tàn 7",
+      "printedPage": 17,
+      "problemId": "ending-007",
+      "background": {
+        "type": "color",
+        "value": "#fffdf7"
+      },
+      "elements": [
+        {
+          "id": "p017-title",
+          "type": "text",
+          "content": "THẾ CỜ TÀN 7  (ENDING 7)",
+          "x": 6,
+          "y": 3,
+          "width": 88,
+          "height": 5,
+          "style": {
+            "fontSize": 20,
+            "fontWeight": "700",
+            "color": "#1f2a44"
+          }
+        },
+        {
+          "id": "p017-meta",
+          "type": "text",
+          "content": "Belokon, 1968, Giải Nhất (First Prize)",
+          "x": 6,
+          "y": 8,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#333333"
+          }
+        },
+        {
+          "id": "p017-task",
+          "type": "text",
+          "content": "Trắng đi trước và thắng  (White to play and win)",
+          "x": 6,
+          "y": 11.5,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#1f4e8c"
+          }
+        },
+        {
+          "id": "p017-board",
+          "type": "chessboard",
+          "x": 25.0,
+          "y": 15.5,
+          "width": 50,
+          "height": 35.35,
+          "title": "Thế cờ tàn 7",
+          "fen": "7n/8/2n5/7k/6pp/3R1PR1/8/Kb6 w - - 0 1",
+          "originalFen": "7n/8/2n5/7k/6pp/3R1PR1/8/Kb6 w - - 0 1",
+          "orientation": "white",
+          "interactionMode": "legal",
+          "interactive": true,
+          "arrows": [],
+          "highlights": [],
+          "notes": "Trắng đi trước và thắng\nLời giải: 1. Rd5+ Bf5 2. Rg1 Ne7 3. fxg4+ Kh6 4. Rd8 Bh7 5. Rxh8 Ng8 6. g5+ Kg7 7. g6 Kxh8 8. g7#\nKết quả: Trắng thắng",
+          "problemId": "ending-007",
+          "pgn": "[Event \"200 Brilliant Endgames — Ending 7\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"7n/8/2n5/7k/6pp/3R1PR1/8/Kb6 w - - 0 1\"]\n[Annotator \"Belokon, 1968\"]\n\n1. Rd5+ Bf5 (1... Kh6 2. Rxg4) 2. Rg1 (2. Rxf5+ Kg6) 2... Ne7 3. fxg4+ Kh6 4. Rd8 Bh7 5. Rxh8 Ng8 6. g5+ Kg7 7. g6 Kxh8 (7... Bxg6 8. Rxg8+ Kxg8 9. Rxg6+) 8. g7# 1-0"
+        },
+        {
+          "id": "p017-body",
+          "type": "text",
+          "content": "Trắng kết thúc thế cờ này bằng một đòn chiếu hết tinh xảo bậc nhất mà bạn từng được chiêm ngưỡng. Cả hai Xe của Trắng đều đang bị đe dọa, nên Trắng buộc phải tấn công ngay lập tức.\n1. Rd5+   Bf5\nNếu 1 . . . Kh6, 2 Rxg4, cả ba quân của Đen đều rơi vào vòng nguy hiểm.\n2. Rg1\nHay hơn so với 2 Rxf5+ Kg6.\n2. …   Ne7\n3. fxg4+   Kh6\n4. Rd8   Bh7\n5. Rxh8   Ng8\nNhốt chặt quân Xe và đe dọa loại bỏ nó bằng 6 . . . Kg7.\n6. g5+   Kg7\n7. g6\nGiờ đây nếu 7 . . . Bxg6 8 Rxg8+ Kxg8 9 Rxg6+ thắng ngay lập tức.\n7. …   Kxh8\n8. g7 mate\nMột đòn kết liễu (coup-de-grâce) đầy thanh thoát.",
+          "x": 6,
+          "y": 51.85,
+          "width": 88,
+          "height": 42.15,
+          "style": {
+            "fontSize": 13,
+            "lineHeight": 1.38,
+            "color": "#222222"
+          }
+        },
+        {
+          "id": "p017-folio",
+          "type": "text",
+          "content": "17",
+          "x": 44,
+          "y": 95,
+          "width": 12,
+          "height": 3,
+          "style": {
+            "fontSize": 11,
+            "textAlign": "center",
+            "color": "#777777"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-018",
+      "title": "Trang 18 — Thế cờ tàn 8",
+      "printedPage": 18,
+      "problemId": "ending-008",
+      "background": {
+        "type": "color",
+        "value": "#fffdf7"
+      },
+      "elements": [
+        {
+          "id": "p018-title",
+          "type": "text",
+          "content": "THẾ CỜ TÀN 8  (ENDING 8)",
+          "x": 6,
+          "y": 3,
+          "width": 88,
+          "height": 5,
+          "style": {
+            "fontSize": 20,
+            "fontWeight": "700",
+            "color": "#1f2a44"
+          }
+        },
+        {
+          "id": "p018-meta",
+          "type": "text",
+          "content": "(Tên tác giả/năm bị cắt trong ảnh gốc)",
+          "x": 6,
+          "y": 8,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#333333"
+          }
+        },
+        {
+          "id": "p018-task",
+          "type": "text",
+          "content": "Trắng đi trước và hòa  (White to play and draw)",
+          "x": 6,
+          "y": 11.5,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#1f4e8c"
+          }
+        },
+        {
+          "id": "p018-board",
+          "type": "chessboard",
+          "x": 25.0,
+          "y": 15.5,
+          "width": 50,
+          "height": 35.35,
+          "title": "Thế cờ tàn 8",
+          "fen": "r4n2/p1K5/k7/n2p4/N3Nr2/1PPP4/1P1P3b/8 w - - 0 1",
+          "originalFen": "r4n2/p1K5/k7/n2p4/N3Nr2/1PPP4/1P1P3b/8 w - - 0 1",
+          "orientation": "white",
+          "interactionMode": "legal",
+          "interactive": true,
+          "arrows": [],
+          "highlights": [],
+          "notes": "Trắng đi trước và hòa\nLời giải: 1. Nac5+ Kb5 2. Nd6+ Kxc5 3. b4+ Rxb4 4. d4+ Rxd4 5. b4+ Rxb4 6. d4+ Rxd4 7. cxd4+ Kxd4\nKết quả: Hòa",
+          "problemId": "ending-008",
+          "pgn": "[Event \"200 Brilliant Endgames — Ending 8\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1/2-1/2\"]\n[SetUp \"1\"]\n[FEN \"r4n2/p1K5/k7/n2p4/N3Nr2/1PPP4/1P1P3b/8 w - - 0 1\"]\n\n1. Nac5+ Kb5 2. Nd6+ Kxc5 3. b4+ Rxb4 4. d4+ Rxd4 5. b4+ Rxb4 6. d4+ Rxd4 7. cxd4+ Kxd4 1/2-1/2"
+        },
+        {
+          "id": "p018-body",
+          "type": "text",
+          "content": "Chỉ sau bảy nước đi, Trắng đã lần lượt thí một Mã và toàn bộ năm quân Tốt — nhanh hết mức có thể để Đen ăn hết chúng — nhằm ép nên một ván hòa pat đầy khéo léo.\n1. Nac5+   Kb5\n2. Nd6+   Kxc5\n3. b4+   Rxb4\n4. d4+   Rxd4\n5. b4+   Rxb4\n6. d4+   Rxd4\n7. cxd4+   Kxd4\nHòa pat. (Stalemate.)\nCả Vua lẫn quân Mã đang bị giằng đều không thể di chuyển.\nMột thế cờ tàn giản dị nhưng đầy thú vị.",
+          "x": 6,
+          "y": 51.85,
+          "width": 88,
+          "height": 42.15,
+          "style": {
+            "fontSize": 13,
+            "lineHeight": 1.38,
+            "color": "#222222"
+          }
+        },
+        {
+          "id": "p018-folio",
+          "type": "text",
+          "content": "",
+          "x": 44,
+          "y": 95,
+          "width": 12,
+          "height": 3,
+          "style": {
+            "fontSize": 11,
+            "textAlign": "center",
+            "color": "#777777"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-019",
+      "title": "Trang 19 — Thế cờ tàn 9",
+      "printedPage": 19,
+      "problemId": "ending-009",
+      "background": {
+        "type": "color",
+        "value": "#fffdf7"
+      },
+      "elements": [
+        {
+          "id": "p019-title",
+          "type": "text",
+          "content": "THẾ CỜ TÀN 9  (ENDING 9)",
+          "x": 6,
+          "y": 3,
+          "width": 88,
+          "height": 5,
+          "style": {
+            "fontSize": 20,
+            "fontWeight": "700",
+            "color": "#1f2a44"
+          }
+        },
+        {
+          "id": "p019-meta",
+          "type": "text",
+          "content": "(Tên tác giả/năm bị cắt trong ảnh gốc)",
+          "x": 6,
+          "y": 8,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#333333"
+          }
+        },
+        {
+          "id": "p019-task",
+          "type": "text",
+          "content": "Trắng đi trước và thắng  (White to play and win)",
+          "x": 6,
+          "y": 11.5,
+          "width": 88,
+          "height": 3.5,
+          "style": {
+            "fontSize": 14,
+            "fontWeight": "600",
+            "color": "#1f4e8c"
+          }
+        },
+        {
+          "id": "p019-board",
+          "type": "chessboard",
+          "x": 25.0,
+          "y": 15.5,
+          "width": 50,
+          "height": 35.35,
+          "title": "Thế cờ tàn 9",
+          "fen": "2b2B2/4n3/8/4r1N1/4B3/5K2/3N3k/8 w - - 0 1",
+          "originalFen": "2b2B2/4n3/8/4r1N1/4B3/5K2/3N3k/8 w - - 0 1",
+          "orientation": "white",
+          "interactionMode": "legal",
+          "interactive": true,
+          "arrows": [],
+          "highlights": [],
+          "notes": "Trắng đi trước và thắng\nLời giải: 1. Kf2 Rxe4 2. Ndf3+ Kh1 3. Nxe4 Nf5 4. Nc5\nKết quả: Trắng thắng",
+          "problemId": "ending-009",
+          "pgn": "[Event \"200 Brilliant Endgames — Ending 9\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"2b2B2/4n3/8/4r1N1/4B3/5K2/3N3k/8 w - - 0 1\"]\n\n1. Kf2 Rxe4 (1... Rxg5 2. Nf3+ Kh3 3. Nxg5+ Kh4 4. Bxe7) 2. Ndf3+ Kh1 3. Nxe4 Nf5 4. Nc5! 1-0"
+        },
+        {
+          "id": "p019-body",
+          "type": "text",
+          "content": "Ông Bent, nhà soạn thế cờ tàn hàng đầu của nước Anh, mang đến một món quà thưởng thức với đòn kết thúc hiếm có và tuyệt đẹp này.\n1. Kf2\nVới mối đe dọa đầy uy lực là 2 Nf1 — chiếu hết ngay trong một nước.\n1. …   Rxe4\nNếu thay vào đó Đen đi 1 . . . Rxg5, thì 2 Nf3+ Kh3 3 Nxg5+ Kh4 4 Bxe7 thắng.\n2. Ndf3+   Kh1\n3. Nxe4\nMột lần nữa đe dọa chiếu hết ngay trong một nước.\n3. …   Nf5\n4. Nc5!\nTrắng thắng. (White wins.)\nĐen rơi vào tình cảnh bất lực kỳ lạ. Vua của Đen không thể đi đâu, còn cả Mã lẫn Tượng đều không thể di chuyển mà không bị bắt ngay lập tức.",
+          "x": 6,
+          "y": 51.85,
+          "width": 88,
+          "height": 42.15,
+          "style": {
+            "fontSize": 13,
+            "lineHeight": 1.38,
+            "color": "#222222"
+          }
+        },
+        {
+          "id": "p019-folio",
+          "type": "text",
+          "content": "19",
+          "x": 44,
+          "y": 95,
+          "width": 12,
+          "height": 3,
+          "style": {
+            "fontSize": 11,
+            "textAlign": "center",
+            "color": "#777777"
+          }
+        }
+      ]
+    }
+  ]
+}
