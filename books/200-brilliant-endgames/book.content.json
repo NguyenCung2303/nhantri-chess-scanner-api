@@ -1,0 +1,2203 @@
+{
+  "schemaVersion": "nt-chess-book/1",
+  "id": "200-brilliant-endgames",
+  "title": "200 Brilliant Endgames",
+  "subtitle": {
+    "vi": "Tài liệu giảng dạy & nghiên cứu cờ tàn — Bản dịch tiếng Việt"
+  },
+  "author": "Irving Chernev",
+  "editors": [
+    "Adam Hart-Davis",
+    "Jason Hart-Davis"
+  ],
+  "editionYear": 1989,
+  "language": "vi",
+  "originalLanguage": "en",
+  "coverage": {
+    "printedPages": [
+      10,
+      19
+    ],
+    "items": "Lời tòa soạn + Thế cờ tàn 1–9"
+  },
+  "source": {
+    "filename": "200_Brilliant_Endgames_Trang_10-19_VI_BanDep.docx",
+    "sha256": "1ebd5ffff92cb55fdb0719b4b93562d8083a2e27ec235481c818e0fe000fe444",
+    "crossCheck": "200_Brilliant_Endgames_Trang_10-19_VI_BanDep.pdf (chỉ có 2 trang: Lời tòa soạn + Thế cờ tàn 1)"
+  },
+  "translatorNotes": {
+    "title": "Phụ lục đối chiếu phạm vi & kiểm chứng thế cờ (ghi chú của người dịch, không phải nội dung sách gốc)",
+    "lines": [
+      "1. Kiểm chứng tự động 100%: Toàn bộ 9 thế cờ FEN (Thế cờ tàn 1–9) đã được chạy kiểm thử tự động bằng thư viện python-chess với tất cả các nước đi chính, biến phụ, đòn chiếu hết (mate) và hòa pat (stalemate) trong sách — xác nhận chính xác tuyệt đối từng quân cờ.",
+      "2. Các vị trí mép trên ảnh chụp gốc bị cắt khuyết dòng tiêu đề (giữ nguyên thực trạng, không suy đoán):",
+      "• Mục 3 (Ảnh 5 – trang trái, trang in [12]): Cắt mất dòng tiêu đề \"ENDING 2\" (vẫn rõ \"Afansiev, Duizov, 1969\").",
+      "• Mục 4 (Ảnh 5 – trang phải, trang in 13): Cắt mất dòng tiêu đề \"ENDING 3\" (vẫn rõ \"Afansiev, Duizov, 1970\").",
+      "• Mục 9 (Ảnh 3 – trang trái, trang in [18]): Cắt mất dòng tiêu đề \"ENDING 8\" và tên tác giả/năm.",
+      "• Mục 10 (Ảnh 3 – trang phải, trang in 19): Cắt mất dòng tiêu đề \"ENDING 9\" và tên tác giả/năm (lời bình nhắc đến ông Bent)."
+    ]
+  },
+  "sections": [
+    {
+      "id": "editors-note",
+      "type": "foreword",
+      "title": {
+        "vi": "Lời tòa soạn",
+        "en": "Editor's Note"
+      },
+      "printedPage": 10,
+      "printedNumberVisible": false,
+      "source": {
+        "photo": "WIN_20261103_08_05_06_Scan.jpg",
+        "photoLabel": "Ảnh 4 – Trang trái",
+        "photoSide": "left"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Irving Chernev đã hoàn tất việc sưu tầm tư liệu cho cuốn sách này không lâu trước khi ông qua đời vào năm 1981. Ông đã viết xong các lời bình và sắp xếp các ván cờ theo một trật tự tương đối. Đáng tiếc là ông lại để bản thảo dưới dạng hệ ký hiệu mô tả (descriptive notation). Tệ hơn nữa, toàn bộ đều là bản chép tay. Chính Irving hẳn sẽ là người đầu tiên thừa nhận rằng chữ viết tay của ông không được đẹp — quả thực, nó đã làm đau đầu các chuyên gia giải mã suốt nhiều năm trời. Toàn bộ nét dí dỏm sắc sảo quen thuộc của ông vẫn vẹn nguyên ở đây — đoạn mà chúng tôi tâm đắc nhất là lời bình sau nước đi thứ 5 của Trắng trong Thế cờ tàn 64 (Ending 64) — và chúng tôi đã nỗ lực hết sức để chuyển thể trung thực sang hệ ký hiệu đại số (algebraic notation) sao cho rõ ràng, dễ đọc. Có lẽ chúng tôi vẫn khó tránh khỏi đôi chỗ sai sót — mong bạn đọc lượng thứ — nhưng chúng tôi hy vọng các bạn sẽ yêu thích những thế cờ tàn này nhiều như chính chúng tôi vậy."
+        }
+      ],
+      "signature": {
+        "names": [
+          "Adam Hart-Davis",
+          "Jason Hart-Davis"
+        ],
+        "date": {
+          "vi": "Tháng 9 năm 1989",
+          "en": "September 1989"
+        }
+      }
+    }
+  ],
+  "problems": [
+    {
+      "id": "ending-001",
+      "number": 1,
+      "title": {
+        "vi": "Thế cờ tàn 1",
+        "en": "Ending 1"
+      },
+      "titleReconstructed": false,
+      "composer": "Afansiev, Duizov",
+      "year": 1967,
+      "award": null,
+      "task": {
+        "sideToMove": "white",
+        "goal": "win",
+        "vi": "Trắng đi trước và thắng",
+        "en": "White to play and win"
+      },
+      "printedPage": 11,
+      "printedNumberVisible": false,
+      "source": {
+        "photo": "WIN_20261103_08_05_06_Scan.jpg",
+        "photoLabel": "Ảnh 4 – Trang phải",
+        "photoSide": "right"
+      },
+      "board": {
+        "fen": "5K1B/8/7p/5k1r/8/5PP1/p3P3/8 w - - 0 1",
+        "orientation": "white",
+        "pieces": {
+          "white": [
+            "e2P",
+            "f3P",
+            "f8K",
+            "g3P",
+            "h8B"
+          ],
+          "black": [
+            "a2P",
+            "f5K",
+            "h5R",
+            "h6P"
+          ]
+        }
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Nước đi đầu tiên hiển nhiên là 1 g4+, bắt được Xe, hẳn sẽ được chín mươi chín trên một trăm kỳ thủ lựa chọn. Thế nhưng nước đi đầy uy lực này lại thất bại! Sau 1 g4+ Kg6! 2 gxh5+ Kh7 3 Bc3 (hoặc đi tới bất kỳ ô nào khác) a1=Q 4 Bxa1, Đen thủ hòa thành công nhờ thế hòa pat!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cách đi chính xác:"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": "Kf7",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Giờ đây mối đe dọa 2 g4+ trở nên hết sức nguy hiểm."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": null,
+          "black": "Rh1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chắc chắn không thể đi 1 . . . Rg5 2 e4 mate."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 2,
+          "white": "e4+",
+          "black": "Kg5"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": "Bf6+",
+          "black": "Kh5"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": "g4 mate",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Một thế cờ tàn tuyệt hay."
+        }
+      ],
+      "solution": {
+        "result": "1-0",
+        "resultVi": "Trắng thắng",
+        "finalState": "checkmate",
+        "mainline": [
+          "Kf7",
+          "Rh1",
+          "e4+",
+          "Kg5",
+          "Bf6+",
+          "Kh5",
+          "g4#"
+        ],
+        "moves": [
+          {
+            "san": "Kf7",
+            "uci": "f8f7",
+            "fenAfter": "7B/5K2/7p/5k1r/8/5PP1/p3P3/8 b - - 1 1",
+            "variations": [
+              [
+                {
+                  "san": "g4+",
+                  "uci": "g3g4",
+                  "fenAfter": "5K1B/8/7p/5k1r/6P1/5P2/p3P3/8 b - - 0 1"
+                },
+                {
+                  "san": "Kg6",
+                  "uci": "f5g6",
+                  "fenAfter": "5K1B/8/6kp/7r/6P1/5P2/p3P3/8 w - - 1 2",
+                  "nags": [
+                    1
+                  ]
+                },
+                {
+                  "san": "gxh5+",
+                  "uci": "g4h5",
+                  "fenAfter": "5K1B/8/6kp/7P/8/5P2/p3P3/8 b - - 0 2"
+                },
+                {
+                  "san": "Kh7",
+                  "uci": "g6h7",
+                  "fenAfter": "5K1B/7k/7p/7P/8/5P2/p3P3/8 w - - 1 3"
+                },
+                {
+                  "san": "Bc3",
+                  "uci": "h8c3",
+                  "fenAfter": "5K2/7k/7p/7P/8/2B2P2/p3P3/8 b - - 2 3"
+                },
+                {
+                  "san": "a1=Q",
+                  "uci": "a2a1q",
+                  "fenAfter": "5K2/7k/7p/7P/8/2B2P2/4P3/q7 w - - 0 4"
+                },
+                {
+                  "san": "Bxa1",
+                  "uci": "c3a1",
+                  "fenAfter": "5K2/7k/7p/7P/8/5P2/4P3/B7 b - - 0 4",
+                  "comment": "Hòa pat."
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Rh1",
+            "uci": "h5h1",
+            "fenAfter": "7B/5K2/7p/5k2/8/5PP1/p3P3/7r w - - 2 2",
+            "variations": [
+              [
+                {
+                  "san": "Rg5",
+                  "uci": "h5g5",
+                  "fenAfter": "7B/5K2/7p/5kr1/8/5PP1/p3P3/8 w - - 2 2"
+                },
+                {
+                  "san": "e4#",
+                  "uci": "e2e4",
+                  "fenAfter": "7B/5K2/7p/5kr1/4P3/5PP1/p7/8 b - - 0 2"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "e4+",
+            "uci": "e2e4",
+            "fenAfter": "7B/5K2/7p/5k2/4P3/5PP1/p7/7r b - - 0 2"
+          },
+          {
+            "san": "Kg5",
+            "uci": "f5g5",
+            "fenAfter": "7B/5K2/7p/6k1/4P3/5PP1/p7/7r w - - 1 3"
+          },
+          {
+            "san": "Bf6+",
+            "uci": "h8f6",
+            "fenAfter": "8/5K2/5B1p/6k1/4P3/5PP1/p7/7r b - - 2 3"
+          },
+          {
+            "san": "Kh5",
+            "uci": "g5h5",
+            "fenAfter": "8/5K2/5B1p/7k/4P3/5PP1/p7/7r w - - 3 4"
+          },
+          {
+            "san": "g4#",
+            "uci": "g3g4",
+            "fenAfter": "8/5K2/5B1p/7k/4P1P1/5P2/p7/7r b - - 0 4"
+          }
+        ],
+        "pgn": "[Event \"200 Brilliant Endgames — Ending 1\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"5K1B/8/7p/5k1r/8/5PP1/p3P3/8 w - - 0 1\"]\n[Annotator \"Afansiev, Duizov, 1967\"]\n\n1. Kf7 (1. g4+? Kg6! 2. gxh5+ Kh7 3. Bc3 a1=Q 4. Bxa1 {Hòa pat.}) 1... Rh1 (1... Rg5 2. e4#) 2. e4+ Kg5 3. Bf6+ Kh5 4. g4# 1-0"
+      },
+      "review": {
+        "board": "VERIFIED_BY_RULES",
+        "text": "NEEDS_REVIEW",
+        "items": [
+          {
+            "level": "warning",
+            "field": "composer",
+            "note": "Có thể sai chính tả do đọc ảnh: tên thường gặp là \"A. Afanasiev, E. Dvizov\" (Афанасьев, Двизов). Cần đối chiếu ảnh gốc."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ending-002",
+      "number": 2,
+      "title": {
+        "vi": "Thế cờ tàn 2",
+        "en": "Ending 2"
+      },
+      "titleReconstructed": true,
+      "composer": "Afansiev, Duizov",
+      "year": 1969,
+      "award": null,
+      "task": {
+        "sideToMove": "white",
+        "goal": "draw",
+        "vi": "Trắng đi trước và hòa",
+        "en": "White to play and draw"
+      },
+      "printedPage": 12,
+      "printedNumberVisible": false,
+      "source": {
+        "photo": "WIN_20261103_08_06_20_Scan.jpg",
+        "photoLabel": "Ảnh 5 – Trang trái",
+        "photoSide": "left"
+      },
+      "board": {
+        "fen": "2n1kq2/8/K3P3/4N1PN/8/7B/8/8 w - - 0 1",
+        "orientation": "white",
+        "pieces": {
+          "white": [
+            "a6K",
+            "e5N",
+            "e6P",
+            "g5P",
+            "h3B",
+            "h5N"
+          ],
+          "black": [
+            "c8N",
+            "e8K",
+            "f8Q"
+          ]
+        }
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Những nước đi êm ái đôi khi cũng uy lực không kém gì những đòn giáng sấm sét, như ta thấy ở đây."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": "Nf6+",
+          "black": "Kd8"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không thể đi 1 . . . Ke7, khi đó 2 Ng6+ bắt chết Hậu."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 2,
+          "white": "e7+!",
+          "black": "Nxe7"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bắt buộc, vì nếu ăn lại bằng Vua hoặc Hậu sẽ thua bởi đòn chĩa đôi của Mã."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": "Kb7!",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Êm ái, nhưng đầy hiệu quả."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": null,
+          "black": "Qg7"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nước đỡ duy nhất có thể; Vua không thể di chuyển, Mã không dám nhúc nhích vì sẽ bị 4 Nc6 mate, trong khi Hậu cũng không còn nước đi an toàn nào khác."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": "Kb8!",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Trắng bằng lòng chờ đợi hoặc lặp lại nước đi."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": null,
+          "black": "Qf8"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quân Hậu (than ôi!) không còn ô an toàn nào khác để mở đường."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 5,
+          "white": "Kb7",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Hòa cờ. (Drawn.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vua Trắng lặng lẽ ép hòa bằng thế lặp lại vị trí."
+        }
+      ],
+      "solution": {
+        "result": "1/2-1/2",
+        "resultVi": "Hòa",
+        "finalState": "none",
+        "mainline": [
+          "Nf6+",
+          "Kd8",
+          "e7+",
+          "Nxe7",
+          "Kb7",
+          "Qg7",
+          "Kb8",
+          "Qf8",
+          "Kb7"
+        ],
+        "moves": [
+          {
+            "san": "Nf6+",
+            "uci": "h5f6",
+            "fenAfter": "2n1kq2/8/K3PN2/4N1P1/8/7B/8/8 b - - 1 1"
+          },
+          {
+            "san": "Kd8",
+            "uci": "e8d8",
+            "fenAfter": "2nk1q2/8/K3PN2/4N1P1/8/7B/8/8 w - - 2 2",
+            "variations": [
+              [
+                {
+                  "san": "Ke7",
+                  "uci": "e8e7",
+                  "fenAfter": "2n2q2/4k3/K3PN2/4N1P1/8/7B/8/8 w - - 2 2"
+                },
+                {
+                  "san": "Ng6+",
+                  "uci": "e5g6",
+                  "fenAfter": "2n2q2/4k3/K3PNN1/6P1/8/7B/8/8 b - - 3 2"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "e7+",
+            "uci": "e6e7",
+            "fenAfter": "2nk1q2/4P3/K4N2/4N1P1/8/7B/8/8 b - - 0 2",
+            "nags": [
+              1
+            ]
+          },
+          {
+            "san": "Nxe7",
+            "uci": "c8e7",
+            "fenAfter": "3k1q2/4n3/K4N2/4N1P1/8/7B/8/8 w - - 0 3"
+          },
+          {
+            "san": "Kb7",
+            "uci": "a6b7",
+            "fenAfter": "3k1q2/1K2n3/5N2/4N1P1/8/7B/8/8 b - - 1 3",
+            "nags": [
+              1
+            ]
+          },
+          {
+            "san": "Qg7",
+            "uci": "f8g7",
+            "fenAfter": "3k4/1K2n1q1/5N2/4N1P1/8/7B/8/8 w - - 2 4"
+          },
+          {
+            "san": "Kb8",
+            "uci": "b7b8",
+            "fenAfter": "1K1k4/4n1q1/5N2/4N1P1/8/7B/8/8 b - - 3 4",
+            "nags": [
+              1
+            ]
+          },
+          {
+            "san": "Qf8",
+            "uci": "g7f8",
+            "fenAfter": "1K1k1q2/4n3/5N2/4N1P1/8/7B/8/8 w - - 4 5"
+          },
+          {
+            "san": "Kb7",
+            "uci": "b8b7",
+            "fenAfter": "3k1q2/1K2n3/5N2/4N1P1/8/7B/8/8 b - - 5 5"
+          }
+        ],
+        "pgn": "[Event \"200 Brilliant Endgames — Ending 2\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1/2-1/2\"]\n[SetUp \"1\"]\n[FEN \"2n1kq2/8/K3P3/4N1PN/8/7B/8/8 w - - 0 1\"]\n[Annotator \"Afansiev, Duizov, 1969\"]\n\n1. Nf6+ Kd8 (1... Ke7 2. Ng6+) 2. e7+! Nxe7 3. Kb7! Qg7 4. Kb8! Qf8 5. Kb7 1/2-1/2"
+      },
+      "review": {
+        "board": "VERIFIED_BY_RULES",
+        "text": "NEEDS_REVIEW",
+        "items": [
+          {
+            "level": "info",
+            "field": "title",
+            "note": "Dòng tiêu đề \"ENDING 2\" bị cắt ở mép trên ảnh chụp gốc."
+          },
+          {
+            "level": "warning",
+            "field": "composer",
+            "note": "Có thể sai chính tả do đọc ảnh: tên thường gặp là \"A. Afanasiev, E. Dvizov\" (Афанасьев, Двизов). Cần đối chiếu ảnh gốc."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ending-003",
+      "number": 3,
+      "title": {
+        "vi": "Thế cờ tàn 3",
+        "en": "Ending 3"
+      },
+      "titleReconstructed": true,
+      "composer": "Afansiev, Duizov",
+      "year": 1970,
+      "award": null,
+      "task": {
+        "sideToMove": "white",
+        "goal": "draw",
+        "vi": "Trắng đi trước và hòa",
+        "en": "White to play and draw"
+      },
+      "printedPage": 13,
+      "printedNumberVisible": true,
+      "source": {
+        "photo": "WIN_20261103_08_06_20_Scan.jpg",
+        "photoLabel": "Ảnh 5 – Trang phải",
+        "photoSide": "right"
+      },
+      "board": {
+        "fen": "5k1K/3p2R1/6pb/4P3/8/5p2/8/8 w - - 0 1",
+        "orientation": "white",
+        "pieces": {
+          "white": [
+            "e5P",
+            "g7R",
+            "h8K"
+          ],
+          "black": [
+            "d7P",
+            "f3P",
+            "f8K",
+            "g6P",
+            "h6B"
+          ]
+        }
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Bất chấp tình thế hiểm nghèo — một quân Xe đang bị tấn công, còn một quân Tốt đối phương thì đang lao xuống chuẩn bị phong Hậu — Trắng vẫn thủ hòa bằng một đòn phối hợp nhỏ đầy mê hoặc."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": "Rxg6",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Tấn công Tượng, đồng thời đe dọa 2 Rf6+, bắt được quân Tốt nguy hiểm."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": null,
+          "black": "Bg7+"
+        },
+        {
+          "type": "paragraph",
+          "text": "Một tài nguyên phòng thủ khéo léo và đầy bất ngờ."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 2,
+          "white": "Rxg7",
+          "black": "f2"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": "e6",
+          "black": "f1=Q"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hoặc 3 . . . dxe6 4 Rg8+ Kf7 5 Rg7+ Kf6 6 Kg8, và mối đe dọa 7 Rf7+ mang tính quyết định."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": "Rf7+",
+          "black": "Qxf7"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 5,
+          "white": "e7+",
+          "black": "any",
+          "note": "Hòa pat. (Stalemate.)"
+        }
+      ],
+      "solution": {
+        "result": "1/2-1/2",
+        "resultVi": "Hòa",
+        "finalState": "check",
+        "mainline": [
+          "Rxg6",
+          "Bg7+",
+          "Rxg7",
+          "f2",
+          "e6",
+          "f1=Q",
+          "Rf7+",
+          "Qxf7",
+          "e7+"
+        ],
+        "moves": [
+          {
+            "san": "Rxg6",
+            "uci": "g7g6",
+            "fenAfter": "5k1K/3p4/6Rb/4P3/8/5p2/8/8 b - - 0 1"
+          },
+          {
+            "san": "Bg7+",
+            "uci": "h6g7",
+            "fenAfter": "5k1K/3p2b1/6R1/4P3/8/5p2/8/8 w - - 1 2"
+          },
+          {
+            "san": "Rxg7",
+            "uci": "g6g7",
+            "fenAfter": "5k1K/3p2R1/8/4P3/8/5p2/8/8 b - - 0 2"
+          },
+          {
+            "san": "f2",
+            "uci": "f3f2",
+            "fenAfter": "5k1K/3p2R1/8/4P3/8/8/5p2/8 w - - 0 3"
+          },
+          {
+            "san": "e6",
+            "uci": "e5e6",
+            "fenAfter": "5k1K/3p2R1/4P3/8/8/8/5p2/8 b - - 0 3"
+          },
+          {
+            "san": "f1=Q",
+            "uci": "f2f1q",
+            "fenAfter": "5k1K/3p2R1/4P3/8/8/8/8/5q2 w - - 0 4",
+            "variations": [
+              [
+                {
+                  "san": "dxe6",
+                  "uci": "d7e6",
+                  "fenAfter": "5k1K/6R1/4p3/8/8/8/5p2/8 w - - 0 4"
+                },
+                {
+                  "san": "Rg8+",
+                  "uci": "g7g8",
+                  "fenAfter": "5kRK/8/4p3/8/8/8/5p2/8 b - - 1 4"
+                },
+                {
+                  "san": "Kf7",
+                  "uci": "f8f7",
+                  "fenAfter": "6RK/5k2/4p3/8/8/8/5p2/8 w - - 2 5"
+                },
+                {
+                  "san": "Rg7+",
+                  "uci": "g8g7",
+                  "fenAfter": "7K/5kR1/4p3/8/8/8/5p2/8 b - - 3 5"
+                },
+                {
+                  "san": "Kf6",
+                  "uci": "f7f6",
+                  "fenAfter": "7K/6R1/4pk2/8/8/8/5p2/8 w - - 4 6"
+                },
+                {
+                  "san": "Kg8",
+                  "uci": "h8g8",
+                  "fenAfter": "6K1/6R1/4pk2/8/8/8/5p2/8 b - - 5 6"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Rf7+",
+            "uci": "g7f7",
+            "fenAfter": "5k1K/3p1R2/4P3/8/8/8/8/5q2 b - - 1 4"
+          },
+          {
+            "san": "Qxf7",
+            "uci": "f1f7",
+            "fenAfter": "5k1K/3p1q2/4P3/8/8/8/8/8 w - - 0 5"
+          },
+          {
+            "san": "e7+",
+            "uci": "e6e7",
+            "fenAfter": "5k1K/3pPq2/8/8/8/8/8/8 b - - 0 5"
+          }
+        ],
+        "pgn": "[Event \"200 Brilliant Endgames — Ending 3\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1/2-1/2\"]\n[SetUp \"1\"]\n[FEN \"5k1K/3p2R1/6pb/4P3/8/5p2/8/8 w - - 0 1\"]\n[Annotator \"Afansiev, Duizov, 1970\"]\n\n1. Rxg6 Bg7+ 2. Rxg7 f2 3. e6 f1=Q (3... dxe6 4. Rg8+ Kf7 5. Rg7+ Kf6 6. Kg8) 4. Rf7+ Qxf7 5. e7+ 1/2-1/2"
+      },
+      "review": {
+        "board": "VERIFIED_BY_RULES",
+        "text": "NEEDS_REVIEW",
+        "items": [
+          {
+            "level": "info",
+            "field": "title",
+            "note": "Dòng tiêu đề \"ENDING 3\" bị cắt ở mép trên ảnh chụp gốc."
+          },
+          {
+            "level": "warning",
+            "field": "composer",
+            "note": "Có thể sai chính tả do đọc ảnh: tên thường gặp là \"A. Afanasiev, E. Dvizov\" (Афанасьев, Двизов). Cần đối chiếu ảnh gốc."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ending-004",
+      "number": 4,
+      "title": {
+        "vi": "Thế cờ tàn 4",
+        "en": "Ending 4"
+      },
+      "titleReconstructed": false,
+      "composer": "Apschenek",
+      "year": 1933,
+      "award": null,
+      "task": {
+        "sideToMove": "white",
+        "goal": "win",
+        "vi": "Trắng đi trước và thắng",
+        "en": "White to play and win"
+      },
+      "printedPage": 14,
+      "printedNumberVisible": false,
+      "source": {
+        "photo": "WIN_20261103_08_06_45_Scan.jpg",
+        "photoLabel": "Ảnh 1 – Trang trái",
+        "photoSide": "left"
+      },
+      "board": {
+        "fen": "7K/6p1/4P2k/2B4p/8/p3R3/bp6/8 w - - 0 1",
+        "orientation": "white",
+        "pieces": {
+          "white": [
+            "c5B",
+            "e3R",
+            "e6P",
+            "h8K"
+          ],
+          "black": [
+            "a2B",
+            "a3P",
+            "b2P",
+            "g7P",
+            "h5P",
+            "h6K"
+          ]
+        }
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Vua Đen khốn khổ vì bị vây chặt bởi chính đạo quân của mình."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": "Re1",
+          "black": "b1=Q"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 2,
+          "white": "Rxb1",
+          "black": "Bxb1"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": "e7",
+          "black": "a2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu thay vào đó Đen đi 3 . . . Bg6 để chặn Tốt, nước đáp trả 4 Be3 mate sẽ khiến Đen phải bẽ bàng."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": "Be3+",
+          "black": "g5"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bắt buộc, vì 4 . . . Kg6 sẽ cho phép Trắng phong Hậu kèm chiếu."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 5,
+          "white": "Bd4",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Kìm chân Tốt cột a của Đen, đồng thời đe dọa phong Hậu cho quân Tốt thông của chính mình."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 5,
+          "white": null,
+          "black": "Bg6"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 6,
+          "white": "Bg7 mate!",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Đức Vua xấu số không còn lối thoát!"
+        }
+      ],
+      "solution": {
+        "result": "1-0",
+        "resultVi": "Trắng thắng",
+        "finalState": "checkmate",
+        "mainline": [
+          "Re1",
+          "b1=Q",
+          "Rxb1",
+          "Bxb1",
+          "e7",
+          "a2",
+          "Be3+",
+          "g5",
+          "Bd4",
+          "Bg6",
+          "Bg7#"
+        ],
+        "moves": [
+          {
+            "san": "Re1",
+            "uci": "e3e1",
+            "fenAfter": "7K/6p1/4P2k/2B4p/8/p7/bp6/4R3 b - - 1 1"
+          },
+          {
+            "san": "b1=Q",
+            "uci": "b2b1q",
+            "fenAfter": "7K/6p1/4P2k/2B4p/8/p7/b7/1q2R3 w - - 0 2"
+          },
+          {
+            "san": "Rxb1",
+            "uci": "e1b1",
+            "fenAfter": "7K/6p1/4P2k/2B4p/8/p7/b7/1R6 b - - 0 2"
+          },
+          {
+            "san": "Bxb1",
+            "uci": "a2b1",
+            "fenAfter": "7K/6p1/4P2k/2B4p/8/p7/8/1b6 w - - 0 3"
+          },
+          {
+            "san": "e7",
+            "uci": "e6e7",
+            "fenAfter": "7K/4P1p1/7k/2B4p/8/p7/8/1b6 b - - 0 3"
+          },
+          {
+            "san": "a2",
+            "uci": "a3a2",
+            "fenAfter": "7K/4P1p1/7k/2B4p/8/8/p7/1b6 w - - 0 4",
+            "variations": [
+              [
+                {
+                  "san": "Bg6",
+                  "uci": "b1g6",
+                  "fenAfter": "7K/4P1p1/6bk/2B4p/8/p7/8/8 w - - 1 4"
+                },
+                {
+                  "san": "Be3#",
+                  "uci": "c5e3",
+                  "fenAfter": "7K/4P1p1/6bk/7p/8/p3B3/8/8 b - - 2 4"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Be3+",
+            "uci": "c5e3",
+            "fenAfter": "7K/4P1p1/7k/7p/8/4B3/p7/1b6 b - - 1 4"
+          },
+          {
+            "san": "g5",
+            "uci": "g7g5",
+            "fenAfter": "7K/4P3/7k/6pp/8/4B3/p7/1b6 w - - 0 5",
+            "variations": [
+              [
+                {
+                  "san": "Kg6",
+                  "uci": "h6g6",
+                  "fenAfter": "7K/4P1p1/6k1/7p/8/4B3/p7/1b6 w - - 2 5"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Bd4",
+            "uci": "e3d4",
+            "fenAfter": "7K/4P3/7k/6pp/3B4/8/p7/1b6 b - - 1 5"
+          },
+          {
+            "san": "Bg6",
+            "uci": "b1g6",
+            "fenAfter": "7K/4P3/6bk/6pp/3B4/8/p7/8 w - - 2 6"
+          },
+          {
+            "san": "Bg7#",
+            "uci": "d4g7",
+            "fenAfter": "7K/4P1B1/6bk/6pp/8/8/p7/8 b - - 3 6"
+          }
+        ],
+        "pgn": "[Event \"200 Brilliant Endgames — Ending 4\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"7K/6p1/4P2k/2B4p/8/p3R3/bp6/8 w - - 0 1\"]\n[Annotator \"Apschenek, 1933\"]\n\n1. Re1 b1=Q 2. Rxb1 Bxb1 3. e7 a2 (3... Bg6 4. Be3#) 4. Be3+ g5 (4... Kg6) 5. Bd4 Bg6 6. Bg7# 1-0"
+      },
+      "review": {
+        "board": "VERIFIED_BY_RULES",
+        "text": "OK",
+        "items": []
+      }
+    },
+    {
+      "id": "ending-005",
+      "number": 5,
+      "title": {
+        "vi": "Thế cờ tàn 5",
+        "en": "Ending 5"
+      },
+      "titleReconstructed": false,
+      "composer": "Babic",
+      "year": 1901,
+      "award": null,
+      "task": {
+        "sideToMove": "white",
+        "goal": "draw",
+        "vi": "Trắng đi trước và hòa",
+        "en": "White to play and draw"
+      },
+      "printedPage": 15,
+      "printedNumberVisible": true,
+      "source": {
+        "photo": "WIN_20261103_08_06_45_Scan.jpg",
+        "photoLabel": "Ảnh 1 – Trang phải",
+        "photoSide": "right"
+      },
+      "board": {
+        "fen": "B6b/8/2K3k1/3p4/8/1p6/7B/8 w - - 0 1",
+        "orientation": "white",
+        "pieces": {
+          "white": [
+            "a8B",
+            "c6K",
+            "h2B"
+          ],
+          "black": [
+            "b3P",
+            "d5P",
+            "g6K",
+            "h8B"
+          ]
+        }
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Sự chuẩn xác tuyệt đối về nhịp độ thời gian làm nên nét đặc trưng của thế cờ nghiên cứu này."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": "Be5!",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Một nước thí quân bắt buộc phải chấp nhận."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": null,
+          "black": "Bxe5"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu thay vào đó Đen đi 1 . . . d4, tiếp theo sẽ là 2 Bxd4 Bxd4 3 Kd5 b2 4 Kxd4 b1=Q 5 Be4+ và quân Hậu bị bắt mất."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 2,
+          "white": "Kxd5",
+          "black": "Kf5"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cũng không khá hơn là 2 . . . Bf6 3 Ke6 và Trắng dùng Tượng kiểm soát ô e4."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": "Bc6",
+          "black": "b2"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": "Ba4",
+          "black": "b1=Q"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 5,
+          "white": "Bc2+",
+          "black": "Qxc2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hòa pat. (Stalemate.)"
+        }
+      ],
+      "solution": {
+        "result": "1/2-1/2",
+        "resultVi": "Hòa",
+        "finalState": "stalemate",
+        "mainline": [
+          "Be5",
+          "Bxe5",
+          "Kxd5",
+          "Kf5",
+          "Bc6",
+          "b2",
+          "Ba4",
+          "b1=Q",
+          "Bc2+",
+          "Qxc2"
+        ],
+        "moves": [
+          {
+            "san": "Be5",
+            "uci": "h2e5",
+            "fenAfter": "B6b/8/2K3k1/3pB3/8/1p6/8/8 b - - 1 1",
+            "nags": [
+              1
+            ]
+          },
+          {
+            "san": "Bxe5",
+            "uci": "h8e5",
+            "fenAfter": "B7/8/2K3k1/3pb3/8/1p6/8/8 w - - 0 2",
+            "variations": [
+              [
+                {
+                  "san": "d4",
+                  "uci": "d5d4",
+                  "fenAfter": "B6b/8/2K3k1/4B3/3p4/1p6/8/8 w - - 0 2"
+                },
+                {
+                  "san": "Bxd4",
+                  "uci": "e5d4",
+                  "fenAfter": "B6b/8/2K3k1/8/3B4/1p6/8/8 b - - 0 2"
+                },
+                {
+                  "san": "Bxd4",
+                  "uci": "h8d4",
+                  "fenAfter": "B7/8/2K3k1/8/3b4/1p6/8/8 w - - 0 3"
+                },
+                {
+                  "san": "Kd5",
+                  "uci": "c6d5",
+                  "fenAfter": "B7/8/6k1/3K4/3b4/1p6/8/8 b - - 1 3"
+                },
+                {
+                  "san": "b2",
+                  "uci": "b3b2",
+                  "fenAfter": "B7/8/6k1/3K4/3b4/8/1p6/8 w - - 0 4"
+                },
+                {
+                  "san": "Kxd4",
+                  "uci": "d5d4",
+                  "fenAfter": "B7/8/6k1/8/3K4/8/1p6/8 b - - 0 4"
+                },
+                {
+                  "san": "b1=Q",
+                  "uci": "b2b1q",
+                  "fenAfter": "B7/8/6k1/8/3K4/8/8/1q6 w - - 0 5"
+                },
+                {
+                  "san": "Be4+",
+                  "uci": "a8e4",
+                  "fenAfter": "8/8/6k1/8/3KB3/8/8/1q6 b - - 1 5"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Kxd5",
+            "uci": "c6d5",
+            "fenAfter": "B7/8/6k1/3Kb3/8/1p6/8/8 b - - 0 2"
+          },
+          {
+            "san": "Kf5",
+            "uci": "g6f5",
+            "fenAfter": "B7/8/8/3Kbk2/8/1p6/8/8 w - - 1 3",
+            "variations": [
+              [
+                {
+                  "san": "Bf6",
+                  "uci": "e5f6",
+                  "fenAfter": "B7/8/5bk1/3K4/8/1p6/8/8 w - - 1 3"
+                },
+                {
+                  "san": "Ke6",
+                  "uci": "d5e6",
+                  "fenAfter": "B7/8/4Kbk1/8/8/1p6/8/8 b - - 2 3"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Bc6",
+            "uci": "a8c6",
+            "fenAfter": "8/8/2B5/3Kbk2/8/1p6/8/8 b - - 2 3"
+          },
+          {
+            "san": "b2",
+            "uci": "b3b2",
+            "fenAfter": "8/8/2B5/3Kbk2/8/8/1p6/8 w - - 0 4"
+          },
+          {
+            "san": "Ba4",
+            "uci": "c6a4",
+            "fenAfter": "8/8/8/3Kbk2/B7/8/1p6/8 b - - 1 4"
+          },
+          {
+            "san": "b1=Q",
+            "uci": "b2b1q",
+            "fenAfter": "8/8/8/3Kbk2/B7/8/8/1q6 w - - 0 5"
+          },
+          {
+            "san": "Bc2+",
+            "uci": "a4c2",
+            "fenAfter": "8/8/8/3Kbk2/8/8/2B5/1q6 b - - 1 5"
+          },
+          {
+            "san": "Qxc2",
+            "uci": "b1c2",
+            "fenAfter": "8/8/8/3Kbk2/8/8/2q5/8 w - - 0 6"
+          }
+        ],
+        "pgn": "[Event \"200 Brilliant Endgames — Ending 5\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1/2-1/2\"]\n[SetUp \"1\"]\n[FEN \"B6b/8/2K3k1/3p4/8/1p6/7B/8 w - - 0 1\"]\n[Annotator \"Babic, 1901\"]\n\n1. Be5! Bxe5 (1... d4 2. Bxd4 Bxd4 3. Kd5 b2 4. Kxd4 b1=Q 5. Be4+) 2. Kxd5 Kf5 (2... Bf6 3. Ke6) 3. Bc6 b2 4. Ba4 b1=Q 5. Bc2+ Qxc2 1/2-1/2"
+      },
+      "review": {
+        "board": "VERIFIED_BY_RULES",
+        "text": "OK",
+        "items": []
+      }
+    },
+    {
+      "id": "ending-006",
+      "number": 6,
+      "title": {
+        "vi": "Thế cờ tàn 6",
+        "en": "Ending 6"
+      },
+      "titleReconstructed": false,
+      "composer": "Badaj",
+      "year": 1967,
+      "award": null,
+      "task": {
+        "sideToMove": "white",
+        "goal": "draw",
+        "vi": "Trắng đi trước và hòa",
+        "en": "White to play and draw"
+      },
+      "printedPage": 16,
+      "printedNumberVisible": false,
+      "source": {
+        "photo": "WIN_20261103_08_07_18_Scan.jpg",
+        "photoLabel": "Ảnh 2 – Trang trái",
+        "photoSide": "left"
+      },
+      "board": {
+        "fen": "8/7k/8/6r1/B4b2/3K1n2/7P/5N2 w - - 0 1",
+        "orientation": "white",
+        "pieces": {
+          "white": [
+            "a4B",
+            "d3K",
+            "f1N",
+            "h2P"
+          ],
+          "black": [
+            "f3N",
+            "f4B",
+            "g5R",
+            "h7K"
+          ]
+        }
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Sự điều động khéo léo của Vua Trắng giúp ông thoát khỏi một thất bại tưởng chừng như cầm chắc."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": "Ke4",
+          "black": "Nh4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu thay vào đó Đen thử 1 . . . Nxh2, tiếp theo sẽ là 2 Kxf4 Rg4+ 3 Kf5 Rxa4 4 Nxh2 và thế cờ hòa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hoặc nếu 1 . . . Rg1 2 Kxf4 Rxf1 3 Bb5 Rf2 4 Kg3 Rb2 5 Bd3+ tiếp theo là 6 Kxf3 và hòa cờ."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 2,
+          "white": "Kxf4",
+          "black": "Rf5+"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": "Kg4",
+          "black": "Rxf1"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": "Bc2+",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Không thể ăn ngay 4 Kxh4, vì nước đáp trả 4 . . . Rf4+ sẽ bắt chết Tượng."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": null,
+          "black": "Ng6"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 5,
+          "white": "Kh5",
+          "black": "Rf6"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 6,
+          "white": "h4",
+          "black": "Kg7"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 7,
+          "white": "Bxg6!",
+          "black": "Rxg6"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hòa pat. (Stalemate.)"
+        }
+      ],
+      "solution": {
+        "result": "1/2-1/2",
+        "resultVi": "Hòa",
+        "finalState": "stalemate",
+        "mainline": [
+          "Ke4",
+          "Nh4",
+          "Kxf4",
+          "Rf5+",
+          "Kg4",
+          "Rxf1",
+          "Bc2+",
+          "Ng6",
+          "Kh5",
+          "Rf6",
+          "h4",
+          "Kg7",
+          "Bxg6",
+          "Rxg6"
+        ],
+        "moves": [
+          {
+            "san": "Ke4",
+            "uci": "d3e4",
+            "fenAfter": "8/7k/8/6r1/B3Kb2/5n2/7P/5N2 b - - 1 1"
+          },
+          {
+            "san": "Nh4",
+            "uci": "f3h4",
+            "fenAfter": "8/7k/8/6r1/B3Kb1n/8/7P/5N2 w - - 2 2",
+            "variations": [
+              [
+                {
+                  "san": "Nxh2",
+                  "uci": "f3h2",
+                  "fenAfter": "8/7k/8/6r1/B3Kb2/8/7n/5N2 w - - 0 2"
+                },
+                {
+                  "san": "Kxf4",
+                  "uci": "e4f4",
+                  "fenAfter": "8/7k/8/6r1/B4K2/8/7n/5N2 b - - 0 2"
+                },
+                {
+                  "san": "Rg4+",
+                  "uci": "g5g4",
+                  "fenAfter": "8/7k/8/8/B4Kr1/8/7n/5N2 w - - 1 3"
+                },
+                {
+                  "san": "Kf5",
+                  "uci": "f4f5",
+                  "fenAfter": "8/7k/8/5K2/B5r1/8/7n/5N2 b - - 2 3"
+                },
+                {
+                  "san": "Rxa4",
+                  "uci": "g4a4",
+                  "fenAfter": "8/7k/8/5K2/r7/8/7n/5N2 w - - 0 4"
+                },
+                {
+                  "san": "Nxh2",
+                  "uci": "f1h2",
+                  "fenAfter": "8/7k/8/5K2/r7/8/7N/8 b - - 0 4"
+                }
+              ],
+              [
+                {
+                  "san": "Rg1",
+                  "uci": "g5g1",
+                  "fenAfter": "8/7k/8/8/B3Kb2/5n2/7P/5Nr1 w - - 2 2"
+                },
+                {
+                  "san": "Kxf4",
+                  "uci": "e4f4",
+                  "fenAfter": "8/7k/8/8/B4K2/5n2/7P/5Nr1 b - - 0 2"
+                },
+                {
+                  "san": "Rxf1",
+                  "uci": "g1f1",
+                  "fenAfter": "8/7k/8/8/B4K2/5n2/7P/5r2 w - - 0 3"
+                },
+                {
+                  "san": "Bb5",
+                  "uci": "a4b5",
+                  "fenAfter": "8/7k/8/1B6/5K2/5n2/7P/5r2 b - - 1 3"
+                },
+                {
+                  "san": "Rf2",
+                  "uci": "f1f2",
+                  "fenAfter": "8/7k/8/1B6/5K2/5n2/5r1P/8 w - - 2 4"
+                },
+                {
+                  "san": "Kg3",
+                  "uci": "f4g3",
+                  "fenAfter": "8/7k/8/1B6/8/5nK1/5r1P/8 b - - 3 4"
+                },
+                {
+                  "san": "Rb2",
+                  "uci": "f2b2",
+                  "fenAfter": "8/7k/8/1B6/8/5nK1/1r5P/8 w - - 4 5"
+                },
+                {
+                  "san": "Bd3+",
+                  "uci": "b5d3",
+                  "fenAfter": "8/7k/8/8/8/3B1nK1/1r5P/8 b - - 5 5"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Kxf4",
+            "uci": "e4f4",
+            "fenAfter": "8/7k/8/6r1/B4K1n/8/7P/5N2 b - - 0 2"
+          },
+          {
+            "san": "Rf5+",
+            "uci": "g5f5",
+            "fenAfter": "8/7k/8/5r2/B4K1n/8/7P/5N2 w - - 1 3"
+          },
+          {
+            "san": "Kg4",
+            "uci": "f4g4",
+            "fenAfter": "8/7k/8/5r2/B5Kn/8/7P/5N2 b - - 2 3"
+          },
+          {
+            "san": "Rxf1",
+            "uci": "f5f1",
+            "fenAfter": "8/7k/8/8/B5Kn/8/7P/5r2 w - - 0 4"
+          },
+          {
+            "san": "Bc2+",
+            "uci": "a4c2",
+            "fenAfter": "8/7k/8/8/6Kn/8/2B4P/5r2 b - - 1 4",
+            "variations": [
+              [
+                {
+                  "san": "Kxh4",
+                  "uci": "g4h4",
+                  "fenAfter": "8/7k/8/8/B6K/8/7P/5r2 b - - 0 4"
+                },
+                {
+                  "san": "Rf4+",
+                  "uci": "f1f4",
+                  "fenAfter": "8/7k/8/8/B4r1K/8/7P/8 w - - 1 5"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Ng6",
+            "uci": "h4g6",
+            "fenAfter": "8/7k/6n1/8/6K1/8/2B4P/5r2 w - - 2 5"
+          },
+          {
+            "san": "Kh5",
+            "uci": "g4h5",
+            "fenAfter": "8/7k/6n1/7K/8/8/2B4P/5r2 b - - 3 5"
+          },
+          {
+            "san": "Rf6",
+            "uci": "f1f6",
+            "fenAfter": "8/7k/5rn1/7K/8/8/2B4P/8 w - - 4 6"
+          },
+          {
+            "san": "h4",
+            "uci": "h2h4",
+            "fenAfter": "8/7k/5rn1/7K/7P/8/2B5/8 b - - 0 6"
+          },
+          {
+            "san": "Kg7",
+            "uci": "h7g7",
+            "fenAfter": "8/6k1/5rn1/7K/7P/8/2B5/8 w - - 1 7"
+          },
+          {
+            "san": "Bxg6",
+            "uci": "c2g6",
+            "fenAfter": "8/6k1/5rB1/7K/7P/8/8/8 b - - 0 7",
+            "nags": [
+              1
+            ]
+          },
+          {
+            "san": "Rxg6",
+            "uci": "f6g6",
+            "fenAfter": "8/6k1/6r1/7K/7P/8/8/8 w - - 0 8"
+          }
+        ],
+        "pgn": "[Event \"200 Brilliant Endgames — Ending 6\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1/2-1/2\"]\n[SetUp \"1\"]\n[FEN \"8/7k/8/6r1/B4b2/3K1n2/7P/5N2 w - - 0 1\"]\n[Annotator \"Badaj, 1967\"]\n\n1. Ke4 Nh4 (1... Nxh2 2. Kxf4 Rg4+ 3. Kf5 Rxa4 4. Nxh2) (1... Rg1 2. Kxf4 Rxf1 3. Bb5 Rf2 4. Kg3 Rb2 5. Bd3+) 2. Kxf4 Rf5+ 3. Kg4 Rxf1 4. Bc2+ (4. Kxh4? Rf4+) 4... Ng6 5. Kh5 Rf6 6. h4 Kg7 7. Bxg6! Rxg6 1/2-1/2"
+      },
+      "review": {
+        "board": "VERIFIED_BY_RULES",
+        "text": "OK",
+        "items": []
+      }
+    },
+    {
+      "id": "ending-007",
+      "number": 7,
+      "title": {
+        "vi": "Thế cờ tàn 7",
+        "en": "Ending 7"
+      },
+      "titleReconstructed": false,
+      "composer": "Belokon",
+      "year": 1968,
+      "award": "Giải Nhất (First Prize)",
+      "task": {
+        "sideToMove": "white",
+        "goal": "win",
+        "vi": "Trắng đi trước và thắng",
+        "en": "White to play and win"
+      },
+      "printedPage": 17,
+      "printedNumberVisible": true,
+      "source": {
+        "photo": "WIN_20261103_08_07_18_Scan.jpg",
+        "photoLabel": "Ảnh 2 – Trang phải",
+        "photoSide": "right"
+      },
+      "board": {
+        "fen": "7n/8/2n5/7k/6pp/3R1PR1/8/Kb6 w - - 0 1",
+        "orientation": "white",
+        "pieces": {
+          "white": [
+            "a1K",
+            "d3R",
+            "f3P",
+            "g3R"
+          ],
+          "black": [
+            "b1B",
+            "c6N",
+            "g4P",
+            "h4P",
+            "h5K",
+            "h8N"
+          ]
+        }
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Trắng kết thúc thế cờ này bằng một đòn chiếu hết tinh xảo bậc nhất mà bạn từng được chiêm ngưỡng. Cả hai Xe của Trắng đều đang bị đe dọa, nên Trắng buộc phải tấn công ngay lập tức."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": "Rd5+",
+          "black": "Bf5"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu 1 . . . Kh6, 2 Rxg4, cả ba quân của Đen đều rơi vào vòng nguy hiểm."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 2,
+          "white": "Rg1",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Hay hơn so với 2 Rxf5+ Kg6."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 2,
+          "white": null,
+          "black": "Ne7"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": "fxg4+",
+          "black": "Kh6"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": "Rd8",
+          "black": "Bh7"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 5,
+          "white": "Rxh8",
+          "black": "Ng8"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhốt chặt quân Xe và đe dọa loại bỏ nó bằng 6 . . . Kg7."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 6,
+          "white": "g5+",
+          "black": "Kg7"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 7,
+          "white": "g6",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Giờ đây nếu 7 . . . Bxg6 8 Rxg8+ Kxg8 9 Rxg6+ thắng ngay lập tức."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 7,
+          "white": null,
+          "black": "Kxh8"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 8,
+          "white": "g7 mate",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Một đòn kết liễu (coup-de-grâce) đầy thanh thoát."
+        }
+      ],
+      "solution": {
+        "result": "1-0",
+        "resultVi": "Trắng thắng",
+        "finalState": "checkmate",
+        "mainline": [
+          "Rd5+",
+          "Bf5",
+          "Rg1",
+          "Ne7",
+          "fxg4+",
+          "Kh6",
+          "Rd8",
+          "Bh7",
+          "Rxh8",
+          "Ng8",
+          "g5+",
+          "Kg7",
+          "g6",
+          "Kxh8",
+          "g7#"
+        ],
+        "moves": [
+          {
+            "san": "Rd5+",
+            "uci": "d3d5",
+            "fenAfter": "7n/8/2n5/3R3k/6pp/5PR1/8/Kb6 b - - 1 1"
+          },
+          {
+            "san": "Bf5",
+            "uci": "b1f5",
+            "fenAfter": "7n/8/2n5/3R1b1k/6pp/5PR1/8/K7 w - - 2 2",
+            "variations": [
+              [
+                {
+                  "san": "Kh6",
+                  "uci": "h5h6",
+                  "fenAfter": "7n/8/2n4k/3R4/6pp/5PR1/8/Kb6 w - - 2 2"
+                },
+                {
+                  "san": "Rxg4",
+                  "uci": "g3g4",
+                  "fenAfter": "7n/8/2n4k/3R4/6Rp/5P2/8/Kb6 b - - 0 2"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Rg1",
+            "uci": "g3g1",
+            "fenAfter": "7n/8/2n5/3R1b1k/6pp/5P2/8/K5R1 b - - 3 2",
+            "variations": [
+              [
+                {
+                  "san": "Rxf5+",
+                  "uci": "d5f5",
+                  "fenAfter": "7n/8/2n5/5R1k/6pp/5PR1/8/K7 b - - 0 2"
+                },
+                {
+                  "san": "Kg6",
+                  "uci": "h5g6",
+                  "fenAfter": "7n/8/2n3k1/5R2/6pp/5PR1/8/K7 w - - 1 3"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Ne7",
+            "uci": "c6e7",
+            "fenAfter": "7n/4n3/8/3R1b1k/6pp/5P2/8/K5R1 w - - 4 3"
+          },
+          {
+            "san": "fxg4+",
+            "uci": "f3g4",
+            "fenAfter": "7n/4n3/8/3R1b1k/6Pp/8/8/K5R1 b - - 0 3"
+          },
+          {
+            "san": "Kh6",
+            "uci": "h5h6",
+            "fenAfter": "7n/4n3/7k/3R1b2/6Pp/8/8/K5R1 w - - 1 4"
+          },
+          {
+            "san": "Rd8",
+            "uci": "d5d8",
+            "fenAfter": "3R3n/4n3/7k/5b2/6Pp/8/8/K5R1 b - - 2 4"
+          },
+          {
+            "san": "Bh7",
+            "uci": "f5h7",
+            "fenAfter": "3R3n/4n2b/7k/8/6Pp/8/8/K5R1 w - - 3 5"
+          },
+          {
+            "san": "Rxh8",
+            "uci": "d8h8",
+            "fenAfter": "7R/4n2b/7k/8/6Pp/8/8/K5R1 b - - 0 5"
+          },
+          {
+            "san": "Ng8",
+            "uci": "e7g8",
+            "fenAfter": "6nR/7b/7k/8/6Pp/8/8/K5R1 w - - 1 6"
+          },
+          {
+            "san": "g5+",
+            "uci": "g4g5",
+            "fenAfter": "6nR/7b/7k/6P1/7p/8/8/K5R1 b - - 0 6"
+          },
+          {
+            "san": "Kg7",
+            "uci": "h6g7",
+            "fenAfter": "6nR/6kb/8/6P1/7p/8/8/K5R1 w - - 1 7"
+          },
+          {
+            "san": "g6",
+            "uci": "g5g6",
+            "fenAfter": "6nR/6kb/6P1/8/7p/8/8/K5R1 b - - 0 7"
+          },
+          {
+            "san": "Kxh8",
+            "uci": "g7h8",
+            "fenAfter": "6nk/7b/6P1/8/7p/8/8/K5R1 w - - 0 8",
+            "variations": [
+              [
+                {
+                  "san": "Bxg6",
+                  "uci": "h7g6",
+                  "fenAfter": "6nR/6k1/6b1/8/7p/8/8/K5R1 w - - 0 8"
+                },
+                {
+                  "san": "Rxg8+",
+                  "uci": "h8g8",
+                  "fenAfter": "6R1/6k1/6b1/8/7p/8/8/K5R1 b - - 0 8"
+                },
+                {
+                  "san": "Kxg8",
+                  "uci": "g7g8",
+                  "fenAfter": "6k1/8/6b1/8/7p/8/8/K5R1 w - - 0 9"
+                },
+                {
+                  "san": "Rxg6+",
+                  "uci": "g1g6",
+                  "fenAfter": "6k1/8/6R1/8/7p/8/8/K7 b - - 0 9"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "g7#",
+            "uci": "g6g7",
+            "fenAfter": "6nk/6Pb/8/8/7p/8/8/K5R1 b - - 0 8"
+          }
+        ],
+        "pgn": "[Event \"200 Brilliant Endgames — Ending 7\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"7n/8/2n5/7k/6pp/3R1PR1/8/Kb6 w - - 0 1\"]\n[Annotator \"Belokon, 1968\"]\n\n1. Rd5+ Bf5 (1... Kh6 2. Rxg4) 2. Rg1 (2. Rxf5+ Kg6) 2... Ne7 3. fxg4+ Kh6 4. Rd8 Bh7 5. Rxh8 Ng8 6. g5+ Kg7 7. g6 Kxh8 (7... Bxg6 8. Rxg8+ Kxg8 9. Rxg6+) 8. g7# 1-0"
+      },
+      "review": {
+        "board": "VERIFIED_BY_RULES",
+        "text": "OK",
+        "items": []
+      }
+    },
+    {
+      "id": "ending-008",
+      "number": 8,
+      "title": {
+        "vi": "Thế cờ tàn 8",
+        "en": "Ending 8"
+      },
+      "titleReconstructed": true,
+      "composer": null,
+      "year": null,
+      "award": null,
+      "task": {
+        "sideToMove": "white",
+        "goal": "draw",
+        "vi": "Trắng đi trước và hòa",
+        "en": "White to play and draw"
+      },
+      "printedPage": 18,
+      "printedNumberVisible": false,
+      "source": {
+        "photo": "WIN_20261103_08_07_38_Scan.jpg",
+        "photoLabel": "Ảnh 3 – Trang trái",
+        "photoSide": "left"
+      },
+      "board": {
+        "fen": "r4n2/p1K5/k7/n2p4/N3Nr2/1PPP4/1P1P3b/8 w - - 0 1",
+        "orientation": "white",
+        "pieces": {
+          "white": [
+            "a4N",
+            "b2P",
+            "b3P",
+            "c3P",
+            "c7K",
+            "d2P",
+            "d3P",
+            "e4N"
+          ],
+          "black": [
+            "a5N",
+            "a6K",
+            "a7P",
+            "a8R",
+            "d5P",
+            "f4R",
+            "f8N",
+            "h2B"
+          ]
+        }
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Chỉ sau bảy nước đi, Trắng đã lần lượt thí một Mã và toàn bộ năm quân Tốt — nhanh hết mức có thể để Đen ăn hết chúng — nhằm ép nên một ván hòa pat đầy khéo léo."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": "Nac5+",
+          "black": "Kb5"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 2,
+          "white": "Nd6+",
+          "black": "Kxc5"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": "b4+",
+          "black": "Rxb4"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": "d4+",
+          "black": "Rxd4"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 5,
+          "white": "b4+",
+          "black": "Rxb4"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 6,
+          "white": "d4+",
+          "black": "Rxd4"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 7,
+          "white": "cxd4+",
+          "black": "Kxd4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hòa pat. (Stalemate.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cả Vua lẫn quân Mã đang bị giằng đều không thể di chuyển."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một thế cờ tàn giản dị nhưng đầy thú vị."
+        }
+      ],
+      "solution": {
+        "result": "1/2-1/2",
+        "resultVi": "Hòa",
+        "finalState": "stalemate",
+        "mainline": [
+          "Nac5+",
+          "Kb5",
+          "Nd6+",
+          "Kxc5",
+          "b4+",
+          "Rxb4",
+          "d4+",
+          "Rxd4",
+          "b4+",
+          "Rxb4",
+          "d4+",
+          "Rxd4",
+          "cxd4+",
+          "Kxd4"
+        ],
+        "moves": [
+          {
+            "san": "Nac5+",
+            "uci": "a4c5",
+            "fenAfter": "r4n2/p1K5/k7/n1Np4/4Nr2/1PPP4/1P1P3b/8 b - - 1 1"
+          },
+          {
+            "san": "Kb5",
+            "uci": "a6b5",
+            "fenAfter": "r4n2/p1K5/8/nkNp4/4Nr2/1PPP4/1P1P3b/8 w - - 2 2"
+          },
+          {
+            "san": "Nd6+",
+            "uci": "e4d6",
+            "fenAfter": "r4n2/p1K5/3N4/nkNp4/5r2/1PPP4/1P1P3b/8 b - - 3 2"
+          },
+          {
+            "san": "Kxc5",
+            "uci": "b5c5",
+            "fenAfter": "r4n2/p1K5/3N4/n1kp4/5r2/1PPP4/1P1P3b/8 w - - 0 3"
+          },
+          {
+            "san": "b4+",
+            "uci": "b3b4",
+            "fenAfter": "r4n2/p1K5/3N4/n1kp4/1P3r2/2PP4/1P1P3b/8 b - - 0 3"
+          },
+          {
+            "san": "Rxb4",
+            "uci": "f4b4",
+            "fenAfter": "r4n2/p1K5/3N4/n1kp4/1r6/2PP4/1P1P3b/8 w - - 0 4"
+          },
+          {
+            "san": "d4+",
+            "uci": "d3d4",
+            "fenAfter": "r4n2/p1K5/3N4/n1kp4/1r1P4/2P5/1P1P3b/8 b - - 0 4"
+          },
+          {
+            "san": "Rxd4",
+            "uci": "b4d4",
+            "fenAfter": "r4n2/p1K5/3N4/n1kp4/3r4/2P5/1P1P3b/8 w - - 0 5"
+          },
+          {
+            "san": "b4+",
+            "uci": "b2b4",
+            "fenAfter": "r4n2/p1K5/3N4/n1kp4/1P1r4/2P5/3P3b/8 b - - 0 5"
+          },
+          {
+            "san": "Rxb4",
+            "uci": "d4b4",
+            "fenAfter": "r4n2/p1K5/3N4/n1kp4/1r6/2P5/3P3b/8 w - - 0 6"
+          },
+          {
+            "san": "d4+",
+            "uci": "d2d4",
+            "fenAfter": "r4n2/p1K5/3N4/n1kp4/1r1P4/2P5/7b/8 b - - 0 6"
+          },
+          {
+            "san": "Rxd4",
+            "uci": "b4d4",
+            "fenAfter": "r4n2/p1K5/3N4/n1kp4/3r4/2P5/7b/8 w - - 0 7"
+          },
+          {
+            "san": "cxd4+",
+            "uci": "c3d4",
+            "fenAfter": "r4n2/p1K5/3N4/n1kp4/3P4/8/7b/8 b - - 0 7"
+          },
+          {
+            "san": "Kxd4",
+            "uci": "c5d4",
+            "fenAfter": "r4n2/p1K5/3N4/n2p4/3k4/8/7b/8 w - - 0 8"
+          }
+        ],
+        "pgn": "[Event \"200 Brilliant Endgames — Ending 8\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1/2-1/2\"]\n[SetUp \"1\"]\n[FEN \"r4n2/p1K5/k7/n2p4/N3Nr2/1PPP4/1P1P3b/8 w - - 0 1\"]\n\n1. Nac5+ Kb5 2. Nd6+ Kxc5 3. b4+ Rxb4 4. d4+ Rxd4 5. b4+ Rxb4 6. d4+ Rxd4 7. cxd4+ Kxd4 1/2-1/2"
+      },
+      "review": {
+        "board": "VERIFIED_BY_RULES",
+        "text": "NEEDS_REVIEW",
+        "items": [
+          {
+            "level": "info",
+            "field": "title",
+            "note": "Dòng tiêu đề \"ENDING 8\" cùng tên tác giả/năm sáng tác bị cắt ở mép trên ảnh chụp gốc."
+          },
+          {
+            "level": "warning",
+            "field": "composer",
+            "note": "Tên tác giả/năm bị cắt khỏi ảnh gốc, chưa có dữ liệu."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ending-009",
+      "number": 9,
+      "title": {
+        "vi": "Thế cờ tàn 9",
+        "en": "Ending 9"
+      },
+      "titleReconstructed": true,
+      "composer": null,
+      "year": null,
+      "award": null,
+      "task": {
+        "sideToMove": "white",
+        "goal": "win",
+        "vi": "Trắng đi trước và thắng",
+        "en": "White to play and win"
+      },
+      "printedPage": 19,
+      "printedNumberVisible": true,
+      "source": {
+        "photo": "WIN_20261103_08_07_38_Scan.jpg",
+        "photoLabel": "Ảnh 3 – Trang phải",
+        "photoSide": "right"
+      },
+      "board": {
+        "fen": "2b2B2/4n3/8/4r1N1/4B3/5K2/3N3k/8 w - - 0 1",
+        "orientation": "white",
+        "pieces": {
+          "white": [
+            "d2N",
+            "e4B",
+            "f3K",
+            "f8B",
+            "g5N"
+          ],
+          "black": [
+            "c8B",
+            "e5R",
+            "e7N",
+            "h2K"
+          ]
+        }
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Ông Bent, nhà soạn thế cờ tàn hàng đầu của nước Anh, mang đến một món quà thưởng thức với đòn kết thúc hiếm có và tuyệt đẹp này."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": "Kf2",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Với mối đe dọa đầy uy lực là 2 Nf1 — chiếu hết ngay trong một nước."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 1,
+          "white": null,
+          "black": "Rxe4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu thay vào đó Đen đi 1 . . . Rxg5, thì 2 Nf3+ Kh3 3 Nxg5+ Kh4 4 Bxe7 thắng."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 2,
+          "white": "Ndf3+",
+          "black": "Kh1"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": "Nxe4",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Một lần nữa đe dọa chiếu hết ngay trong một nước."
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 3,
+          "white": null,
+          "black": "Nf5"
+        },
+        {
+          "type": "moveRow",
+          "moveNumber": 4,
+          "white": "Nc5!",
+          "black": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Trắng thắng. (White wins.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đen rơi vào tình cảnh bất lực kỳ lạ. Vua của Đen không thể đi đâu, còn cả Mã lẫn Tượng đều không thể di chuyển mà không bị bắt ngay lập tức."
+        }
+      ],
+      "solution": {
+        "result": "1-0",
+        "resultVi": "Trắng thắng",
+        "finalState": "none",
+        "mainline": [
+          "Kf2",
+          "Rxe4",
+          "Ndf3+",
+          "Kh1",
+          "Nxe4",
+          "Nf5",
+          "Nc5"
+        ],
+        "moves": [
+          {
+            "san": "Kf2",
+            "uci": "f3f2",
+            "fenAfter": "2b2B2/4n3/8/4r1N1/4B3/8/3N1K1k/8 b - - 1 1"
+          },
+          {
+            "san": "Rxe4",
+            "uci": "e5e4",
+            "fenAfter": "2b2B2/4n3/8/6N1/4r3/8/3N1K1k/8 w - - 0 2",
+            "variations": [
+              [
+                {
+                  "san": "Rxg5",
+                  "uci": "e5g5",
+                  "fenAfter": "2b2B2/4n3/8/6r1/4B3/8/3N1K1k/8 w - - 0 2"
+                },
+                {
+                  "san": "Nf3+",
+                  "uci": "d2f3",
+                  "fenAfter": "2b2B2/4n3/8/6r1/4B3/5N2/5K1k/8 b - - 1 2"
+                },
+                {
+                  "san": "Kh3",
+                  "uci": "h2h3",
+                  "fenAfter": "2b2B2/4n3/8/6r1/4B3/5N1k/5K2/8 w - - 2 3"
+                },
+                {
+                  "san": "Nxg5+",
+                  "uci": "f3g5",
+                  "fenAfter": "2b2B2/4n3/8/6N1/4B3/7k/5K2/8 b - - 0 3"
+                },
+                {
+                  "san": "Kh4",
+                  "uci": "h3h4",
+                  "fenAfter": "2b2B2/4n3/8/6N1/4B2k/8/5K2/8 w - - 1 4"
+                },
+                {
+                  "san": "Bxe7",
+                  "uci": "f8e7",
+                  "fenAfter": "2b5/4B3/8/6N1/4B2k/8/5K2/8 b - - 0 4"
+                }
+              ]
+            ]
+          },
+          {
+            "san": "Ndf3+",
+            "uci": "d2f3",
+            "fenAfter": "2b2B2/4n3/8/6N1/4r3/5N2/5K1k/8 b - - 1 2"
+          },
+          {
+            "san": "Kh1",
+            "uci": "h2h1",
+            "fenAfter": "2b2B2/4n3/8/6N1/4r3/5N2/5K2/7k w - - 2 3"
+          },
+          {
+            "san": "Nxe4",
+            "uci": "g5e4",
+            "fenAfter": "2b2B2/4n3/8/8/4N3/5N2/5K2/7k b - - 0 3"
+          },
+          {
+            "san": "Nf5",
+            "uci": "e7f5",
+            "fenAfter": "2b2B2/8/8/5n2/4N3/5N2/5K2/7k w - - 1 4"
+          },
+          {
+            "san": "Nc5",
+            "uci": "e4c5",
+            "fenAfter": "2b2B2/8/8/2N2n2/8/5N2/5K2/7k b - - 2 4",
+            "nags": [
+              1
+            ]
+          }
+        ],
+        "pgn": "[Event \"200 Brilliant Endgames — Ending 9\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"2b2B2/4n3/8/4r1N1/4B3/5K2/3N3k/8 w - - 0 1\"]\n\n1. Kf2 Rxe4 (1... Rxg5 2. Nf3+ Kh3 3. Nxg5+ Kh4 4. Bxe7) 2. Ndf3+ Kh1 3. Nxe4 Nf5 4. Nc5! 1-0"
+      },
+      "review": {
+        "board": "VERIFIED_BY_RULES",
+        "text": "NEEDS_REVIEW",
+        "items": [
+          {
+            "level": "info",
+            "field": "title",
+            "note": "Dòng tiêu đề \"ENDING 9\" cùng tên tác giả/năm sáng tác bị cắt ở mép trên ảnh chụp gốc (nội dung lời bình nhắc đến ông Bent)."
+          },
+          {
+            "level": "warning",
+            "field": "composer",
+            "note": "Tên tác giả/năm bị cắt khỏi ảnh gốc, chưa có dữ liệu."
+          }
+        ]
+      }
+    }
+  ]
+}

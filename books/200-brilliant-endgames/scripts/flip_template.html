@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>200 Brilliant Endgames</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, bookish, a teacher's reading desk
+   IDEA: a real hardback lying open on a green baize study table
+   PICTURE: the open spread itself, boards printed on the paper, a leaf that turns
+   COLOUR and TYPE: baize green ground, cream paper, navy ink, one red ribbon; EB Garamond for the book, Be Vietnam Pro for controls
+   LAYOUT: thin toolbar, the spread centred and as large as the screen allows, chapter row under it */
+:root{color-scheme:light dark;--desk:light-dark(#24463a,#13261f);--desk2:light-dark(#1b372d,#0d1b16);--paper:#fbf7ec;--paper2:#f3ecdb;--ink:#1d2433;--navy:#1f3a68;--red:#a8322a;--muted:#6b6457;--ui:light-dark(#f3efe4,#e8e2d2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 40%,var(--desk),var(--desk2));color:var(--ui);font:15px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:12px max(3vw,14px)}
+header h1{margin:0;font:600 19px/1.2 "EB Garamond",serif;letter-spacing:.01em}
+header h1 small{display:block;font:400 13px "Be Vietnam Pro",sans-serif;opacity:.75}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{font:inherit;cursor:pointer}
+.btn{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:var(--ui)}
+.btn:hover{background:rgba(255,255,255,.16)}.btn:disabled{opacity:.35;cursor:default}
+.btn:focus-visible,.mv:focus-visible,.chap a:focus-visible{outline:2px solid #ffd27a;outline-offset:2px}
+#pg{min-width:110px;text-align:center;font-variant-numeric:tabular-nums}
+label.tg{display:flex;gap:6px;align-items:center;font-size:13px;opacity:.85}
+.stage{display:flex;justify-content:center;padding:6px max(2vw,8px) 10px;perspective:2600px}
+.book{position:relative;display:grid;grid-template-columns:1fr 1fr;width:min(96vw,calc((100vh - 150px)*1.414),1180px);aspect-ratio:1.414/1;filter:drop-shadow(0 22px 40px rgba(0,0,0,.45))}
+.book.single{grid-template-columns:1fr;width:min(94vw,560px);aspect-ratio:auto}
+.single .page{position:relative;min-height:70vh}.single .in{position:static;padding:8% 7% 12%;--fs:16px}.single .bd{--bw:84%}
+.slot{position:relative;overflow:hidden}
+.page{position:absolute;inset:0;background:var(--paper);color:var(--ink);overflow:hidden;font-family:"EB Garamond",Georgia,serif}
+.slot.L .page{border-radius:6px 0 0 6px;background:linear-gradient(to left,rgba(0,0,0,.13),rgba(0,0,0,0) 7%),var(--paper)}
+.slot.R .page,.single .page{border-radius:0 6px 6px 0;background:linear-gradient(to right,rgba(0,0,0,.13),rgba(0,0,0,0) 7%),var(--paper)}
+.page.blank{background:var(--paper2)}
+.in{position:absolute;inset:6.5% 8% 7% 8%;font-size:var(--fs,15px);line-height:1.42}
+.folio{position:absolute;bottom:2.6%;left:0;right:0;text-align:center;font-size:12px;color:var(--muted)}
+.ph{margin:0 0 .15em;font-size:1.55em;font-weight:700;color:var(--navy);line-height:1.1}
+.ph em{font-weight:400;font-size:.62em;color:var(--muted)}
+.meta{font-weight:600;margin:.1em 0}.task{color:var(--navy);font-weight:600;margin:0 0 .5em}.task i{font-weight:400;color:var(--muted)}
+.bd{width:var(--bw,58%);max-width:330px;margin:.4em auto .55em;aspect-ratio:1;display:grid;grid-template:repeat(8,1fr)/repeat(8,1fr);border:2px solid var(--navy);box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.sq{position:relative;background-size:88%;background-position:center;background-repeat:no-repeat}
+.sq.l{background-color:#eef1f4}.sq.d{background-color:#9db0c6}.sq.hl{box-shadow:inset 0 0 0 999px rgba(255,205,80,.45)}
+.sq .c{position:absolute;font:600 7.5px "Be Vietnam Pro",sans-serif;color:#33465f;opacity:.8}.sq .f{right:2px;bottom:1px}.sq .r{left:2px;top:1px}
+.step{display:flex;justify-content:center;align-items:center;gap:4px;margin:-.2em 0 .5em;font-family:"Be Vietnam Pro",sans-serif;font-size:12px;color:var(--muted)}
+.step button{width:30px;height:28px;border:1px solid #cfc6b2;background:#fffdf6;border-radius:5px;color:var(--navy)}
+.step span{min-width:9.5em;text-align:center}
+p{margin:0 0 .42em}.body{text-align:justify;hyphens:auto}
+.row{display:grid;grid-template-columns:2.2em 7.5em 1fr;margin:.05em 0 .3em;font-weight:700;color:var(--navy)}
+.mv{all:unset;cursor:pointer;border-radius:3px;padding:0 3px}.mv:hover{background:#efe6cf}.mv.on{background:#ffe3a3}
+.blk{color:var(--ink)}.row .note{font-weight:400;font-style:italic;color:var(--ink)}
+.rv{margin-top:.6em;padding:.35em .6em;border-left:3px solid var(--red);background:#f8eadf;font:.78em/1.4 "Be Vietnam Pro",sans-serif;color:#6d2a20}
+body.norv .rv{display:none}
+.cover .in{display:flex;flex-direction:column;justify-content:center;text-align:center}
+.cover h2{font-size:2.3em;line-height:1.05;margin:.2em 0;color:var(--navy)}
+.cover .rule{width:40%;height:1px;background:var(--navy);margin:1em auto}
+.sig{text-align:right;font-weight:700;color:var(--navy);margin-top:1.2em}.sig i{font-weight:400;color:var(--ink)}
+.ribbon{position:absolute;top:-8px;right:18%;width:16px;height:22%;background:var(--red);clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%);z-index:5}
+.leaf{position:absolute;top:0;bottom:0;width:50%;transform-style:preserve-3d;z-index:20;transition:transform .7s cubic-bezier(.3,.1,.25,1)}
+.leaf .face{position:absolute;inset:0;backface-visibility:hidden;overflow:hidden}
+.leaf .back{transform:rotateY(180deg)}
+.chap{display:flex;gap:6px;overflow-x:auto;padding:4px max(3vw,14px) 18px;justify-content:center;flex-wrap:wrap}
+.chap a{flex:none;color:var(--ui);text-decoration:none;font-size:13px;padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.chap a.on{background:var(--ui);color:#1b372d}
+@media(prefers-reduced-motion:reduce){.leaf{transition:none}}
+@media(max-width:600px){header h1{font-size:17px}.btn{padding:0 10px}}
+</style></head><body>
+<header><h1>200 Brilliant Endgames <small>Irving Chernev · Bản dịch tiếng Việt · trang 10–19 (bản xem thử)</small></h1>
+<div class="tools"><button class="btn" id="prev" aria-label="Trang trước">‹ Trước</button><span id="pg"></span><button class="btn" id="next" aria-label="Trang sau">Sau ›</button>
+<label class="tg"><input type="checkbox" id="rvt" checked> Ghi chú kiểm duyệt</label></div></header>
+<div class="stage"><div class="book" id="book"></div></div>
+<nav class="chap" id="chap"></nav>
+<script>
+{
+const DATA=__DATA__, PC=__PIECES__;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// pages in reading order: cover, then printed pages 10..19
+const pages=[{kind:'cover'},{kind:'fw',sec:DATA.sections[0],folio:10}];
+DATA.problems.forEach(p=>pages.push({kind:'pr',p,folio:p.printedPage}));
+const ply={}; // problem id -> current ply index (-1 = start)
+function fenBoard(fen,hl){const rows=fen.split(' ')[0].split('/');let h='';
+ rows.forEach((r,ri)=>{let c=0;for(const ch of r){if(/\d/.test(ch)){for(let k=0;k<+ch;k++)h+=sq(ri,c++,'')}else h+=sq(ri,c++,ch)}});return h;
+ function sq(r,c,p){const n='abcdefgh'[c]+(8-r);const key=p?(p===p.toUpperCase()?'w':'b')+p.toUpperCase():'';
+  return `<div class="sq ${(r+c)%2?'d':'l'}${hl&&hl.includes(n)?' hl':''}"${key?` style="background-image:url(${PC[key]})"`:''} title="${n}">${r===7?`<span class="c f">${'abcdefgh'[c]}</span>`:''}${c===0?`<span class="c r">${8-r}</span>`:''}</div>`}}
+function boardHTML(p){const i=ply[p.id]??-1,m=p.solution.moves;const fen=i<0?p.board.fen:m[i].fenAfter;const hl=i<0?null:[m[i].uci.slice(0,2),m[i].uci.slice(2,4)];
+ const lab=i<0?'Thế ban đầu · Trắng đi':`${Math.floor(i/2)+1}.${i%2?' …':''} ${m[i].san}`;
+ return `<div class="bd" aria-label="Bàn cờ ${esc(p.title.vi)}">${fenBoard(fen,hl)}</div><div class="step"><button data-go="first" aria-label="Về đầu">⏮</button><button data-go="-1" aria-label="Nước trước">◀</button><span>${esc(lab)}</span><button data-go="1" aria-label="Nước sau">▶</button><button data-go="last" aria-label="Nước cuối">⏭</button></div>`}
+function pageHTML(pg){
+ if(!pg) return `<div class="page blank"></div>`;
+ if(pg.kind==='cover') return `<div class="page cover"><div class="ribbon"></div><div class="in"><div style="font-size:.95em;color:var(--muted)">TÀI LIỆU GIẢNG DẠY &amp; NGHIÊN CỨU CỜ TÀN</div><h2>200 Brilliant Endgames</h2><div style="font-size:1.15em">Irving Chernev</div><div class="rule"></div><div>Biên tập: Adam Hart-Davis &amp; Jason Hart-Davis (1989)</div><div style="margin-top:.6em;color:var(--muted)">Bản dịch tiếng Việt · Lời tòa soạn và Thế cờ tàn 1–9</div></div></div>`;
+ if(pg.kind==='fw'){const s=pg.sec;return `<div class="page"><div class="in"><h3 class="ph" style="text-align:center;margin-bottom:.8em">LỜI TÒA SOẠN <em>(EDITOR'S NOTE)</em></h3><div class="body">${s.content.map(b=>`<p>${esc(b.text)}</p>`).join('')}</div><div class="sig">ADAM HART-DAVIS<br>JASON HART-DAVIS<br><i>Tháng 9 năm 1989</i></div></div><div class="folio"></div></div>`}
+ const p=pg.p,cur=ply[p.id]??-1;
+ const meta=p.composer?`${esc(p.composer)}, ${p.year}${p.award?', '+esc(p.award):''}`:'';
+ const body=p.content.map(b=>{if(b.type==='paragraph')return `<p class="body">${esc(b.text)}</p>`;
+  const wi=2*(b.moveNumber-1),bi=wi+1;
+  const w=b.white?`<button class="mv${cur===wi?' on':''}" data-ply="${wi}">${esc(b.white)}</button>`:'. . .';
+  const k=b.black?(b.black==='any'?'<span class="blk">bất kỳ</span>':`<button class="mv blk${cur===bi?' on':''}" data-ply="${bi}">${esc(b.black)}</button>`):'';
+  return `<div class="row"><span>${b.moveNumber}</span><span>${w}</span><span>${k}${b.note?` <span class="note">— ${esc(b.note)}</span>`:''}</span></div>`}).join('');
+ const rv=p.review.items.map(r=>`<div class="rv">Kiểm duyệt: ${esc(r.note)}</div>`).join('');
+ return `<div class="page" data-pid="${p.id}"><div class="in"><h3 class="ph">${p.titleReconstructed?'[':''}THẾ CỜ TÀN ${p.number}${p.titleReconstructed?']':''} <em>(ENDING ${p.number})</em></h3>${meta?`<div class="meta">${meta}</div>`:''}<div class="task">${esc(p.task.vi)} <i>(${esc(p.task.en)})</i></div><div data-board>${boardHTML(p)}</div>${body}${rv}</div><div class="folio">${p.printedNumberVisible?p.printedPage:''}</div></div>`}
+function fit(el){if(single)return;const inn=el.querySelector('.in');if(!inn)return;const W=el.clientWidth;let fs=Math.max(9,W/31);inn.style.setProperty('--fs',fs+'px');
+ let bw=58;inn.style.setProperty('--bw',bw+'%');let guard=0;
+ while(inn.scrollHeight>inn.clientHeight+1&&guard++<60){if(bw>40&&(fs<W/36||bw>48)){bw-=2;inn.style.setProperty('--bw',bw+'%')}else if(fs>7){fs-=.4;inn.style.setProperty('--fs',fs+'px')}else break}}
+const book=document.getElementById('book');const mq=matchMedia('(max-width:820px),(orientation:portrait)');
+let single=mq.matches,pos=0,busy=false; // pos: spread index (or page index when single)
+const spreads=[[null,0]];for(let i=1;i<pages.length;i+=2)spreads.push([i,i+1<pages.length?i+1:null]);
+const count=()=>single?pages.length:spreads.length;
+function slotsFor(k){return single?[k]:spreads[k]}
+function draw(){book.className='book'+(single?' single':'');const s=slotsFor(pos);
+ book.innerHTML=single?`<div class="slot S">${pageHTML(pages[s[0]])}</div>`:`<div class="slot L">${pageHTML(pages[s[0]])}</div><div class="slot R">${pageHTML(pages[s[1]])}</div>`;
+ book.querySelectorAll('.page').forEach(fit);ui()}
+function ui(){document.getElementById('prev').disabled=pos<=0;document.getElementById('next').disabled=pos>=count()-1;
+ const s=slotsFor(pos).filter(x=>x!=null).map(i=>pages[i]).map(p=>p.kind==='cover'?'Bìa':'Trang '+p.folio);
+ document.getElementById('pg').textContent=s.join(' – ');
+ const cur=slotsFor(pos);document.querySelectorAll('#chap a').forEach(a=>a.classList.toggle('on',cur.includes(+a.dataset.i)));
+ try{localStorage.setItem('ntbook-pos',JSON.stringify({single,pos}))}catch(e){}}
+function go(d,target){if(busy)return;const to=target??pos+d;if(to<0||to>=count()||to===pos)return;
+ const fwd=to>pos,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ if(single||reduce){pos=to;draw();if(single&&book.getBoundingClientRect().top<0)book.scrollIntoView({block:'start'});return}
+ busy=true;const nxt=spreads[to],L=book.querySelector('.slot.L'),R=book.querySelector('.slot.R');
+ const leaf=document.createElement('div');leaf.className='leaf';
+ if(fwd){leaf.style.left='50%';leaf.style.transformOrigin='left center';leaf.innerHTML=`<div class="face">${R.innerHTML}</div><div class="face back">${pageHTML(pages[nxt[0]])}</div>`;R.innerHTML=pageHTML(pages[nxt[1]]);}
+ else{leaf.style.left='0';leaf.style.transformOrigin='right center';leaf.innerHTML=`<div class="face">${L.innerHTML}</div><div class="face back">${pageHTML(pages[nxt[1]])}</div>`;L.innerHTML=pageHTML(pages[nxt[0]]);}
+ book.appendChild(leaf);leaf.querySelectorAll('.page').forEach(fit);book.querySelectorAll('.slot .page').forEach(fit);
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{leaf.style.transform=`rotateY(${fwd?-180:180}deg)`}));
+ const done=()=>{if(!busy)return;busy=false;pos=to;draw()};leaf.addEventListener('transitionend',done,{once:true});setTimeout(done,900)}
+function refreshBoard(pid){const p=DATA.problems.find(x=>x.id===pid);book.querySelectorAll(`.page[data-pid="${pid}"]`).forEach(pg=>{pg.querySelector('[data-board]').innerHTML=boardHTML(p);
+ pg.querySelectorAll('.mv').forEach(b=>b.classList.toggle('on',+b.dataset.ply===(ply[pid]??-1)))})}
+book.addEventListener('click',e=>{const pg=e.target.closest('.page[data-pid]');if(!pg)return;const pid=pg.dataset.pid,p=DATA.problems.find(x=>x.id===pid),n=p.solution.moves.length;
+ const g=e.target.closest('[data-go]'),mv=e.target.closest('.mv');let i=ply[pid]??-1;
+ if(g){const v=g.dataset.go;i=v==='first'?-1:v==='last'?n-1:Math.max(-1,Math.min(n-1,i+ +v))}else if(mv)i=+mv.dataset.ply;else return;
+ ply[pid]=i;refreshBoard(pid)});
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+let sx=null;book.addEventListener('pointerdown',e=>{if(!e.target.closest('button'))sx=e.clientX});
+book.addEventListener('pointerup',e=>{if(sx==null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>50)go(dx<0?1:-1)});
+document.getElementById('rvt').onchange=e=>document.body.classList.toggle('norv',!e.target.checked);
+document.getElementById('chap').innerHTML=pages.map((p,i)=>i===0?'':`<a href="#" data-i="${i}">${p.kind==='fw'?'Lời tòa soạn':'Thế '+p.p.number}</a>`).join('');
+document.getElementById('chap').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const i=+a.dataset.i;go(0,single?i:spreads.findIndex(s=>s.includes(i)))});
+mq.addEventListener('change',()=>{const first=slotsFor(pos).find(x=>x!=null)??0;single=mq.matches;pos=single?first:spreads.findIndex(s=>s.includes(first));draw()});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>book.querySelectorAll('.page').forEach(fit),120)});
+try{const s=JSON.parse(localStorage.getItem('ntbook-pos')||'null');if(s&&s.single===single&&s.pos<count())pos=s.pos}catch(e){}
+draw();document.fonts&&document.fonts.ready.then(()=>book.querySelectorAll('.page').forEach(fit));
+}
+</script></body></html>
