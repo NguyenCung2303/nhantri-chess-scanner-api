@@ -6,7 +6,6 @@ import cv2
 import fitz
 
 
-START_PAGE = 3
 ZOOM = 4.0
 MIN_BOARD_AREA = 80000
 FILES = "abcdefgh"
@@ -24,13 +23,15 @@ def ensure_dirs(work_dir: Path):
     return page_dir, board_dir, square_dir
 
 
-def render_pdf_to_images(pdf_path: Path, page_dir: Path):
+def render_pdf_to_images(pdf_path: Path, page_dir: Path, start_page: int = 1, end_page: int | None = None):
+    """Render PDF pages [start_page, end_page] (1-based, inclusive) to PNG files."""
     doc = fitz.open(pdf_path)
+    total = len(doc)
+    first = max(1, int(start_page or 1))
+    last = total if end_page is None else min(total, int(end_page))
     page_paths = []
 
-    END_PAGE = 6
-
-for page_index in range(START_PAGE - 1, min(len(doc), END_PAGE)):
+    for page_index in range(first - 1, last):
         page = doc[page_index]
         matrix = fitz.Matrix(ZOOM, ZOOM)
         pix = page.get_pixmap(matrix=matrix)
@@ -41,7 +42,31 @@ for page_index in range(START_PAGE - 1, min(len(doc), END_PAGE)):
 
         page_paths.append((page_number, output_path))
 
+    doc.close()
     return page_paths
+
+
+def pdf_page_count(pdf_path: Path) -> int:
+    with fitz.open(pdf_path) as doc:
+        return len(doc)
+
+
+def _overlap_ratio(a, b):
+    ax, ay, aw, ah = a
+    bx, by, bw, bh = b
+    ix = max(0, min(ax + aw, bx + bw) - max(ax, bx))
+    iy = max(0, min(ay + ah, by + bh) - max(ay, by))
+    smaller = min(aw * ah, bw * bh) or 1
+    return (ix * iy) / float(smaller)
+
+
+def dedupe_boxes(boxes, threshold=0.6):
+    """Keep the largest box when two square candidates overlap (frame + inner grid)."""
+    kept = []
+    for box in sorted(boxes, key=lambda b: b[2] * b[3], reverse=True):
+        if all(_overlap_ratio(box, other) < threshold for other in kept):
+            kept.append(box)
+    return sorted(kept, key=lambda b: (b[1], b[0]))
 
 
 def split_board_to_squares(board_image_path: Path, board_key: str, square_dir: Path):
@@ -170,7 +195,8 @@ def detect_chess_boards(page_image_path: Path, page_number: int, board_dir: Path
         if is_square_like and is_big_enough:
             candidates.append((x, y, w, h))
 
-    candidates = sorted(candidates, key=lambda box: (box[1], box[0]))
+    candidates = dedupe_boxes(candidates)
+    image_height, image_width = original.shape[:2]
 
     items = []
 
@@ -203,13 +229,20 @@ def detect_chess_boards(page_image_path: Path, page_number: int, board_dir: Path
             "boardImagePath": str(board_path),
             "squaresDir": str(board_square_dir),
             "sideToMove": side_to_move,
-            "sideConfidence": side_confidence
+            "sideConfidence": side_confidence,
+            # Board position on the page in percent, for page-layout consumers (lesson books).
+            "bbox": {
+                "x": round(x * 100.0 / image_width, 3),
+                "y": round(y * 100.0 / image_height, 3),
+                "width": round(w * 100.0 / image_width, 3),
+                "height": round(h * 100.0 / image_height, 3)
+            }
         })
 
     return items
 
 
-def scan_pdf_to_boards(pdf_path: Path, work_dir: Path):
+def scan_pdf_to_boards(pdf_path: Path, work_dir: Path, start_page: int = 1, end_page: int | None = None):
     if work_dir.exists():
         shutil.rmtree(work_dir)
 
@@ -217,7 +250,9 @@ def scan_pdf_to_boards(pdf_path: Path, work_dir: Path):
 
     page_paths = render_pdf_to_images(
         pdf_path=pdf_path,
-        page_dir=page_dir
+        page_dir=page_dir,
+        start_page=start_page,
+        end_page=end_page
     )
 
     all_items = []
