@@ -6,7 +6,7 @@ import json
 from fastapi import FastAPI, UploadFile, File, Query
 from fastapi.responses import JSONResponse
 
-from scanner_core import scan_pdf_to_boards
+from scanner_core import scan_pdf_to_boards, pdf_page_count
 from predict_core import predict_boards
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -43,8 +43,15 @@ def health():
     }
 
 
+MAX_BOOK_PAGES = 80
+
+
 @app.post("/scan-pdf")
-async def scan_pdf(file: UploadFile = File(...)):
+async def scan_pdf(
+        file: UploadFile = File(...),
+        startPage: int = Query(default=1, ge=1),
+        endPage: int | None = Query(default=None, ge=1)
+):
     if not file.filename.lower().endswith(".pdf"):
         return {
             "success": False,
@@ -62,7 +69,9 @@ async def scan_pdf(file: UploadFile = File(...)):
 
     boards = scan_pdf_to_boards(
         pdf_path=upload_path,
-        work_dir=work_dir
+        work_dir=work_dir,
+        start_page=startPage,
+        end_page=endPage
     )
 
     items = predict_boards(boards)
@@ -130,4 +139,63 @@ def get_import_items(
         "offset": offset,
         "nextOffset": offset + limit if offset + limit < total else None,
         "items": paged_items
+    }
+
+@app.post("/scan-book")
+async def scan_book(
+        file: UploadFile = File(...),
+        startPage: int = Query(default=1, ge=1),
+        endPage: int | None = Query(default=None, ge=1)
+):
+    """Scan a page range of a chess book PDF for the web lesson-book importer.
+
+    Returns every scanned page (also pages without boards) with each board's
+    position on the page in percent (bbox) and its predicted FEN, so the web
+    can place an interactive board exactly where the diagram is printed.
+    """
+    if not file.filename.lower().endswith(".pdf"):
+        return JSONResponse(status_code=400, content={"success": False, "message": "Only PDF files are allowed"})
+
+    import_id = str(uuid.uuid4())
+    upload_path = UPLOAD_DIR / f"{import_id}.pdf"
+    work_dir = OUTPUT_DIR / import_id
+    work_dir.mkdir(parents=True, exist_ok=True)
+
+    with open(upload_path, "wb") as buffer:
+        shutil.copyfileobj(file.file, buffer)
+
+    page_count = pdf_page_count(upload_path)
+    first = min(startPage, page_count) if page_count else 1
+    last = min(endPage or page_count, page_count)
+    if last - first + 1 > MAX_BOOK_PAGES:
+        last = first + MAX_BOOK_PAGES - 1
+    if page_count == 0 or last < first:
+        return JSONResponse(status_code=400, content={"success": False, "message": "PDF has no pages in the requested range"})
+
+    boards = scan_pdf_to_boards(pdf_path=upload_path, work_dir=work_dir, start_page=first, end_page=last)
+    items = predict_boards(boards)
+
+    pages = {number: [] for number in range(first, last + 1)}
+    for item in items:
+        pages.setdefault(item.get("page"), []).append({
+            "boardKey": item.get("boardKey"),
+            "boardIndex": item.get("boardIndex"),
+            "bbox": item.get("bbox"),
+            "fen": item.get("fen"),
+            "sideToMove": item.get("sideToMove"),
+            "hasUnknown": item.get("hasUnknown"),
+            "avgConfidence": item.get("avgConfidence")
+        })
+
+    shutil.rmtree(work_dir, ignore_errors=True)
+    upload_path.unlink(missing_ok=True)
+
+    return {
+        "success": True,
+        "filename": file.filename,
+        "pageCount": page_count,
+        "startPage": first,
+        "endPage": last,
+        "boardCount": len(items),
+        "pages": [{"page": number, "boards": pages[number]} for number in sorted(pages)]
     }
